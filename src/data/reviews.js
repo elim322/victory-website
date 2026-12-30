@@ -29,7 +29,6 @@ export const reviews = [
     when: '2022',
     text: "One of the best Public market, I've seen. Organized, clean, cheap parking fee and most of all... almost all of the veggies here are cheap compared if you buy in the amkt, grocery and even metro manila oublic Market. You're going to love the kakanin here like Puto, Ube, suman etc.. dried fish and rice are also a must buy here.. if you are hungry, the mall is here to satisfy your hunger.. jollibee, Bon Chon, chow king, mang inasal, greenwich are one of those food chains here.",
   },
-,
   {
     name: 'Judith J.',
     stars: 5,
