@@ -1,0 +1,17 @@
+---
+import Base from '../layouts/Base.astro';
+import { malls, hoursText, telHref } from '../data/malls.js';
+---
+<Base title="Contact" description="Phone numbers, addresses and hours for each Victory mall.">
+  <header class="wrap page-head"><h1>Contact</h1><p>Call the mall directly for store, parking and lost-item questions. For retail spaces, go to <a href="/leasing/">Leasing</a>.</p></header>
+  <ul class="wrap contacts">
+    {malls.map((m) => (
+      <li>
+        <h2><a href={`/malls/${m.id}/`}>{m.name}</a></h2>
+        <p>{m.address}</p>
+        <p>{hoursText(m)}</p>
+        <p>{m.phone ? <a href={telHref(m.phone)}>{m.phone}</a> : m.facebook ? <a href={m.facebook}>Message on Facebook</a> : <a href={m.maps}>Google Maps listing</a>}</p>
+      </li>
+    ))}
+  </ul>
+</Base>

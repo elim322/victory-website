@@ -1,0 +1,60 @@
+---
+import Base from '../layouts/Base.astro';
+import Img from '../components/Img.astro';
+import images from '../data/images.json';
+---
+<Base title="What’s new" description="Store openings, featured shops and events at Victory malls.">
+  <header class="wrap page-head"><h1>What’s new</h1></header>
+
+  <article class="wrap feature">
+    <div class="feature-img"><Img id="guagua-1" eager sizes="(min-width: 900px) 62vw, 100vw" /></div>
+    <div class="feature-text">
+      <h2>Victory Mall Guagua is open</h2>
+      <p>Pampanga’s first Victory mall has four air-conditioned storeys, a supermarket and a parking level with 145 slots. It is open daily from 10 AM to 8 PM.</p>
+      <p><a class="link" href="/malls/guagua/">Visit the Guagua page</a></p>
+    </div>
+  </article>
+
+  <section class="wrap section">
+    <h2>Recent openings</h2>
+    <ul class="news-rows">
+      <li><time datetime="2026-08-08">8 August 2026</time><div><h3>Tokyo Tempura</h3><p>Freshly made tempura, now at Victory Mall Guagua.</p></div></li>
+      <li><time datetime="2026-05-20">20 May 2026</time><div><h3>Savemart</h3><p>The supermarket opened on the ground floor of Victory Mall Guagua.</p></div></li>
+    </ul>
+  </section>
+
+  <section class="wrap section">
+    <h2>Shops to try</h2>
+    <ul class="spot-grid">
+      <li>
+        <img src={images.stores['vpsslide19-1'].src} width="281" height="212" loading="lazy" alt="BNY The Hip Shop at Victory Park & Shop, Antipolo" />
+        <h3>BNY The Hip Shop</h3><p>Check the newest trends on the second floor of Victory Park & Shop, Antipolo.</p>
+      </li>
+      <li>
+        <img src={images.stores['vpmslide-2'].src} width="281" height="212" loading="lazy" alt="Bakers’ Fair at Victory Pasay Mall" />
+        <h3>Bakers’ Fair</h3><p>A bakery you will find in seven Victory malls, including Pasay, Antipolo and Guagua.</p>
+      </li>
+      <li>
+        <img src={images.stores['vpsslide17-3'].src} width="281" height="212" loading="lazy" alt="Razon’s of Guagua at Victory Park & Shop, Antipolo" />
+        <h3>Razon’s of Guagua</h3><p>Halo-halo and Filipino dishes at Victory Park & Shop, Antipolo.</p>
+      </li>
+    </ul>
+  </section>
+
+  <section class="wrap section" id="past-events">
+    <h2>Past events</h2>
+    <div class="past">
+      <img src="/img/events/lion-dance-2018.webp" width="723" height="537" loading="lazy" alt="Poster for the Victory Malls Chinese New Year lion and dragon dance, 16 February 2018" />
+      <ul class="news-rows">
+        <li><time datetime="2018-12-08">8 December 2018</time><div><h3>Victory Mall & Market opens</h3><p>The Tanauan mall welcomed its first shoppers.</p></div></li>
+        <li><time datetime="2018-02-16">16 February 2018</time><div><h3>Chinese New Year lion and dragon dance</h3><p>Performances at Victory malls to mark the new year.</p></div></li>
+        <li><time datetime="2014-10-25">25 October 2014</time><div><h3>Victory Dance Battle</h3><p>Groups competed at Victory Park & Shop, Antipolo.</p></div></li>
+      </ul>
+    </div>
+  </section>
+
+  <section class="wrap lease-line">
+    <p>For current promos, follow the malls on Facebook.</p>
+    <span class="actions"><a class="btn btn-dark" href="https://www.facebook.com/VictoryMallMarket/">Tanauan</a><a class="btn btn-dark" href="https://www.facebook.com/VictoryParkandShopAntipolo">Antipolo</a></span>
+  </section>
+</Base>

@@ -1,0 +1,90 @@
+---
+import Base from '../layouts/Base.astro';
+import Img from '../components/Img.astro';
+import Status from '../components/Status.astro';
+import { malls, mallById } from '../data/malls.js';
+import { stores } from '../data/directory.js';
+
+const guagua = mallById.guagua;
+const rail = [
+  ['Starbucks', 'antipolo'], ['Mart One Department Store', 'pasay'], ['National Book Store', 'antipolo'], ['Goldilocks', 'bulacan'],
+  ['BNY The Hip Shop', 'antipolo'], ['Greenwich', 'pasay'], ['Japan Home Centre', 'antipolo'], ['Expressions', 'pasay'],
+  ["Razon's of Guagua", 'antipolo'], ['Generika Drugstore', 'bulacan'], ['Bizaare', 'antipolo'], ['HBC', 'pasay'],
+].map(([name, mall]) => ({ name, mall, photo: stores.find((s) => s.name === name).places.find((p) => p.mall === mall).photo }));
+---
+<Base description="Nine Victory malls and markets across Luzon. See hours, search stores and get directions.">
+  <section class="hero">
+    <Img id="antipolo-1" eager sizes="100vw" />
+    <div class="wrap hero-text">
+      <h1>Find your nearest Victory mall</h1>
+      <p>Nine malls and markets, from Quiapo and Pasay to Pampanga and Batangas.</p>
+      <p class="actions"><a class="btn" href="/malls/">See all malls</a><a class="btn btn-light" href="/directory/">Search stores</a></p>
+    </div>
+  </section>
+
+  <section class="hours-strip" aria-labelledby="hours-h">
+    <div class="wrap">
+      <h2 id="hours-h">Hours today</h2>
+      <ul>
+        {malls.map((m) => <li><a href={`/malls/${m.id}/`}><strong>{m.short}</strong><Status mall={m} /></a></li>)}
+      </ul>
+    </div>
+  </section>
+
+  <section class="wrap feature">
+    <div class="feature-img"><Img id="guagua-1" sizes="(min-width: 900px) 62vw, 100vw" /></div>
+    <div class="feature-text">
+      <h2>Victory Mall Guagua is open</h2>
+      <p>{guagua.lead}</p>
+      <p><a class="link" href="/malls/guagua/">Visit the Guagua page</a></p>
+    </div>
+  </section>
+
+  <section class="wrap section">
+    <div class="section-head"><h2>Our malls</h2><a class="link" href="/malls/">Hours and locations</a></div>
+    <ul class="mall-grid">
+      {['pasay', 'bulacan', 'antipolo', 'tanauan', 'quiapo', 'lemery'].map((id) => (
+        <li><a class="mall-tile" href={`/malls/${id}/`}>
+          <Img id={`${id}-1`} alt="" sizes="(min-width: 900px) 33vw, 100vw" />
+          <h3>{mallById[id].name}</h3>
+          <p>{mallById[id].region}</p>
+        </a></li>
+      ))}
+    </ul>
+  </section>
+
+  <section class="band">
+    <div class="wrap rail" aria-labelledby="shops-h">
+      <div class="section-head">
+        <h2 id="shops-h">{stores.length} stores to browse</h2>
+        <div class="rail-btns"><button type="button" value="-1" aria-label="Previous stores">←</button><button type="button" value="1" aria-label="More stores">→</button></div>
+      </div>
+      <ul tabindex="0" aria-label="Featured stores">
+        {rail.map((s) => (
+          <li><a href={`/directory/?q=${encodeURIComponent(s.name)}`}>
+            <img src={s.photo} width="281" height="212" loading="lazy" alt="" />
+            <strong>{s.name}</strong><span>{mallById[s.mall].short}</span>
+          </a></li>
+        ))}
+      </ul>
+      <p><a class="btn" href="/directory/">Open the directory</a></p>
+    </div>
+  </section>
+
+  <section class="wrap section split">
+    <div>
+      <h2>Plan your visit</h2>
+      <ul class="plan">
+        <li><a href="/getting-there/">Directions and parking<span>Train stations, bus terminals, jeepney routes and parking rates</span></a></li>
+        <li><a href="/malls/">Hours and locations<span>All nine malls and markets</span></a></li>
+        <li><a href="/whats-new/">What’s new<span>Store openings and events</span></a></li>
+        <li><a href="/contact/">Contact a mall<span>Phone numbers and addresses</span></a></li>
+      </ul>
+    </div>
+    <div class="lease-card">
+      <h2>Open a shop with us</h2>
+      <p>From a tiangge stall to an anchor store. Send your letter of intent, or fill in the inquiry form.</p>
+      <p><a class="btn btn-light" href="/leasing/">Leasing</a></p>
+    </div>
+  </section>
+</Base>

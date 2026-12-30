@@ -1,0 +1,28 @@
+---
+import Base from '../layouts/Base.astro';
+import { malls, transportLabels } from '../data/malls.js';
+---
+<Base title="Getting there" description="Train stations, bus terminals, jeepney routes and parking for every Victory mall.">
+  <header class="wrap page-head">
+    <h1>Getting there</h1>
+    <p>Pick a mall for its nearest stations, routes and parking.</p>
+    <ul class="jump">{malls.map((m) => <li><a href={`#${m.id}`}>{m.short}</a></li>)}</ul>
+  </header>
+  <div class="wrap">
+    {malls.map((m) => (
+      <section class="trip" id={m.id}>
+        <div>
+          <h2><a href={`/malls/${m.id}/`}>{m.name}</a></h2>
+          <p>{m.address}</p>
+          <p><a class="link" href={m.maps}>Open in Google Maps</a></p>
+        </div>
+        <dl class="routes">
+          {Object.entries(m.transport).map(([mode, lines]) => (
+            <div><dt>{transportLabels[mode]}</dt>{lines.map((l) => <dd>{l}</dd>)}</div>
+          ))}
+        </dl>
+      </section>
+    ))}
+    <p class="note">Parking rates and routes can change. Call the mall to confirm before a long trip.</p>
+  </div>
+</Base>

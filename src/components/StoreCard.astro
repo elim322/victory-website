@@ -1,0 +1,25 @@
+---
+import { mallById } from '../data/malls.js';
+import { categories } from '../data/categories.js';
+import { letterOf } from '../data/directory.js';
+const { store, mall } = Astro.props;
+const places = mall ? store.places.filter((p) => p.mall === mall) : store.places;
+const photos = places.filter((p) => p.photo);
+const search = `${store.name} ${categories[store.cat]}`.toLowerCase();
+---
+<li class="store" data-cat={store.cat} data-malls={places.map((p) => p.mall).join(' ')} data-letter={letterOf(store.name)} data-search={search}>
+  <div class="store-text">
+    <h3>{store.name}</h3>
+    <p class="store-cat">{categories[store.cat]}</p>
+    <ul class="store-places">
+      {places.map((p) => (!mall || p.floor) && (
+        <li data-mall={p.mall}>
+          {mall ? p.floor : <a href={`/malls/${p.mall}/`}>{mallById[p.mall].short}</a>}{!mall && p.floor && <span>, {p.floor.toLowerCase()}</span>}
+        </li>
+      ))}
+    </ul>
+  </div>
+  {photos.map((p, i) => (
+    <img src={p.photo} data-mall={p.mall} hidden={i > 0} width="281" height="212" loading="lazy" alt={`${store.name} at ${mallById[p.mall].name}, ${mallById[p.mall].short}`} />
+  ))}
+</li>

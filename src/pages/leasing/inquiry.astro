@@ -1,0 +1,89 @@
+---
+import Base from '../../layouts/Base.astro';
+import Field from '../../components/Field.astro';
+
+// Field names, ids used for validation, and max lengths match the old contactusls.html.
+const Text = ([name, label, max, extra = {}]) => ({ name, label, max, ...extra });
+const applicant = [
+  ['lineofbusiness', 'Line of business', 48, { req: true }],
+  ['name', 'Name', 40, { req: true, auto: 'name' }],
+  ['position', 'Position', 40, { req: true, auto: 'organization-title' }],
+  ['corporatename', 'Corporate name', 40, { auto: 'organization' }],
+  ['businessadd', 'Business address', 50, { auto: 'street-address' }],
+  ['telno', 'Office telephone', 7, { req: true, mode: 'numeric', hint: '7 digits, numbers only' }],
+  ['residence', 'Residence', 50, { req: true }],
+  ['cellno', 'Cellphone', 11, { req: true, mode: 'numeric', hint: '11 digits, numbers only' }],
+  ['email', 'Email address', 40, { req: true, mode: 'email', auto: 'email' }],
+].map(Text);
+const shop = [
+  ['tradename', 'Trade name', 50, { req: true }],
+  ['merchandise', 'Merchandise', 60, { req: true }],
+  ['target', 'Target market', 40],
+  ['area', 'Area requirement', 10, { req: true }],
+  ['unit', 'Unit type'],
+  ['space', 'Space type', undefined, { req: true }],
+].map(Text);
+const business = [
+  ['namepartner', 'Names of partners', 48],
+  ['natureofbusiness', 'Nature of business', 48],
+  ['years', 'Years in business', 48],
+  ['other', 'Other business', 48],
+].map(Text);
+const branches = [['tradename1', 38, 'tradename2', 50], ['tradename3', 38, 'tradename4', 48], ['tradename5', 38, 'tradename6', 48]];
+const wanted = [
+  ['vps', 'Victory Park & Shop, Antipolo'],
+  ['vpm', 'Victory Pasay Mall'],
+  ['vtcb', 'Victory Town Center, San Jose del Monte'],
+  ['vtcl', 'Victory Town Center, Lemery'],
+  ['vmg', 'Victory Mall Guagua'],
+];
+---
+<Base title="Leasing inquiry" description="Leasing inquiry form for Victory malls.">
+  <header class="wrap page-head narrow">
+    <h1>Leasing inquiry</h1>
+    <p>Fields marked “required” must be filled in. You can also <a href="/docs/leasing-application-form.pdf">download the PDF form</a> and email it to <a href="mailto:vcmcaloocan@victorymalls.com">vcmcaloocan@victorymalls.com</a>.</p>
+  </header>
+  <form action="" method="post" name="contactform" id="contactform" class="wrap narrow inquiry" novalidate>
+    <fieldset>
+      <legend>Applicant</legend>
+      <div class="radios" role="group" aria-labelledby="type-l">
+        <span id="type-l" class="label">Type of application</span>
+        <label><input type="radio" name="radio" id="type" value="type" /> Permanent</label>
+        <label><input type="radio" name="radio" id="type2" value="type" /> Temporary</label>
+      </div>
+      <div class="fields">{applicant.map((f) => <Field {...f} />)}</div>
+    </fieldset>
+    <fieldset>
+      <legend>Proposed shop</legend>
+      <div class="fields">{shop.map((f) => <Field {...f} />)}</div>
+    </fieldset>
+    <fieldset>
+      <legend>Existing branches</legend>
+      {branches.map(([a, am, b, bm], i) => (
+        <div class="fields">
+          <div class="field"><label for={a}>Branch {i + 1} trade name</label><input type="text" id={a} name={a} maxlength={am} /></div>
+          <div class="field"><label for={b}>Branch {i + 1} address</label><input type="text" id={b} name={b} maxlength={bm} /></div>
+        </div>
+      ))}
+    </fieldset>
+    <fieldset>
+      <legend>Business data</legend>
+      <div class="radios" role="group" aria-labelledby="own-l">
+        <span id="own-l" class="label">Type of ownership</span>
+        <label><input type="radio" name="radio" id="ownershp" value="ownershp" /> Single proprietorship</label>
+        <label><input type="radio" name="radio" id="ownership" value="ownership" /> Partnership</label>
+        <label><input type="radio" name="radio" id="ownership2" value="ownership" /> Corporation</label>
+      </div>
+      <div class="fields">{business.map((f) => <Field {...f} />)}</div>
+    </fieldset>
+    <fieldset>
+      <legend>Desired mall</legend>
+      <div class="checks">{wanted.map(([n, l]) => <label><input type="checkbox" name={n} id={n} /> {l}</label>)}</div>
+    </fieldset>
+    <p class="actions">
+      <input class="btn" type="submit" name="submit" id="submit" value="SEND Email" />
+      <input class="btn btn-outline" type="reset" name="clear" id="clear" value="Reset Form" />
+    </p>
+  </form>
+  <script src="../../scripts/leasing-form.js"></script>
+</Base>

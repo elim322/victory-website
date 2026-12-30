@@ -1,0 +1,100 @@
+---
+import '@fontsource-variable/jost/wght.css';
+import '@fontsource-variable/hanken-grotesk/wght.css';
+import '../styles/site.css';
+import { malls } from '../data/malls.js';
+
+const { title, description } = Astro.props;
+const path = Astro.url.pathname;
+const nav = [
+  ['/directory/', 'Stores'],
+  ['/whats-new/', 'What’s new'],
+  ['/getting-there/', 'Getting there'],
+  ['/leasing/', 'Leasing'],
+  ['/about/', 'About'],
+];
+const current = (href) => (path.startsWith(href) ? 'page' : undefined);
+---
+<!doctype html>
+<html lang="en-PH">
+  <head>
+    <meta charset="utf-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1" />
+    <title>{title ? `${title} | Victory Malls` : 'Victory Malls'}</title>
+    <meta name="description" content={description} />
+    <meta name="theme-color" content="#ffffff" />
+    <link rel="icon" href="/favicon.svg" type="image/svg+xml" />
+    <meta property="og:title" content={title ?? 'Victory Malls'} />
+    <meta property="og:description" content={description} />
+    <meta property="og:type" content="website" />
+  </head>
+  <body>
+    <a class="skip" href="#main">Skip to content</a>
+    <header class="site-header">
+      <div class="wrap header-row">
+        <a class="logo" href="/"><img src="/img/logo.webp" width="299" height="68" alt="Victory Malls home" /></a>
+        <button class="menu-btn" type="button" aria-expanded="false" aria-controls="nav">Menu</button>
+        <nav id="nav" aria-label="Main">
+          <ul class="nav-list">
+            <li class="has-panel">
+              <button type="button" aria-expanded="false" aria-controls="malls-panel" class:list={[{ active: path.startsWith('/malls/') }]}>
+                Malls
+                <svg width="10" height="6" viewBox="0 0 10 6" aria-hidden="true"><path d="M1 1l4 4 4-4" fill="none" stroke="currentColor" stroke-width="1.5" /></svg>
+              </button>
+              <div id="malls-panel" class="panel" hidden>
+                <ul class="wrap panel-list">
+                  {malls.map((m) => (
+                    <li><a href={`/malls/${m.id}/`} aria-current={current(`/malls/${m.id}/`)}><strong>{m.short}</strong><span>{m.name}</span></a></li>
+                  ))}
+                  <li><a href="/malls/"><strong>All malls</strong><span>Hours and locations</span></a></li>
+                </ul>
+              </div>
+            </li>
+            {nav.map(([href, label]) => <li><a href={href} aria-current={current(href)}>{label}</a></li>)}
+          </ul>
+        </nav>
+        <form class="header-search" action="/directory/" role="search">
+          <label class="sr" for="site-q">Search stores</label>
+          <input id="site-q" name="q" type="search" placeholder="Search stores" autocomplete="off" />
+        </form>
+      </div>
+    </header>
+
+    <main id="main"><slot /></main>
+
+    <footer class="site-footer">
+      <div class="wrap footer-grid">
+        <div>
+          <h2>Malls</h2>
+          <ul class="cols">{malls.map((m) => <li><a href={`/malls/${m.id}/`}>{m.short}</a></li>)}</ul>
+        </div>
+        <div>
+          <h2>Visit</h2>
+          <ul>
+            <li><a href="/directory/">Store directory</a></li>
+            <li><a href="/whats-new/">What’s new</a></li>
+            <li><a href="/getting-there/">Getting there</a></li>
+            <li><a href="/contact/">Contact</a></li>
+          </ul>
+        </div>
+        <div>
+          <h2>Company</h2>
+          <ul>
+            <li><a href="/about/">About us</a></li>
+            <li><a href="/csr/">Community work</a></li>
+            <li><a href="/leasing/">Leasing</a></li>
+            <li><a href="/photo-credits/">Photo credits</a></li>
+          </ul>
+        </div>
+        <div>
+          <h2>Facebook</h2>
+          <ul>
+            {malls.filter((m) => m.facebook).map((m) => <li><a href={m.facebook}>{m.short}</a></li>)}
+          </ul>
+        </div>
+      </div>
+      <p class="wrap legal">© {new Date().getFullYear()} Victory Malls. Managed by Guru Property Development and Management Corporation.</p>
+    </footer>
+    <script src="../scripts/site.js"></script>
+  </body>
+</html>
