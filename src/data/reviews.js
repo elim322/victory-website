@@ -43,4 +43,11 @@ export const reviews = [
     when: '2023',
     text: "Nice place. You've got everything you need there from getting cash from the ATMs, food, groceries, shopping and more.",
   },
+  {
+    name: 'Sheilla A.',
+    stars: 5,
+    mall: 'lemery',
+    when: '2019',
+    text: 'One stop shop to buy your needs',
+  },
 ];
