@@ -1,0 +1,22 @@
+{
+  "name": "victory-malls",
+  "private": true,
+  "type": "module",
+  "engines": {
+    "node": ">=22.12.0"
+  },
+  "scripts": {
+    "dev": "astro dev",
+    "build": "node scripts/build-redirects.mjs && astro build",
+    "preview": "astro preview",
+    "test": "node --test \"tests/*.test.mjs\""
+  },
+  "dependencies": {
+    "@fontsource-variable/hanken-grotesk": "^6.0.2",
+    "@fontsource-variable/jost": "^6.0.1",
+    "astro": "^7.5.5"
+  },
+  "devDependencies": {
+    "playwright": "^1.66.1"
+  }
+}
