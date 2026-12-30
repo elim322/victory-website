@@ -50,4 +50,18 @@ export const reviews = [
     when: '2019',
     text: 'One stop shop to buy your needs',
   },
+  {
+    name: 'ILOCOSIRENA OUTDOORS',
+    stars: 5,
+    mall: 'pasay',
+    when: '2022',
+    text: 'The mall that has a wet market behind it. A good place the what to cook ingredients, plus restaurants and stalls that provides refreshments and cellphone repair shops.',
+  },
+  {
+    name: 'Galileo A.',
+    stars: 5,
+    mall: 'pasay',
+    when: '2025',
+    text: 'Victory Pasay Mall is a convenient shopping destination offering a mix of retail stores, dining options, and services. Its accessible location makes it a practical spot for quick errands or a casual day out.',
+  },
 ];
