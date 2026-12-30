@@ -1,0 +1,2391 @@
+[
+ {
+  "name": "2GO Express",
+  "mall": "antipolo",
+  "cat": "services",
+  "floor": "",
+  "src": "gmaps-directory",
+  "ref": "2Go Express-Travel",
+  "photo": "vpsslide23-1"
+ },
+ {
+  "name": "7 Queen Bingo Palace",
+  "mall": "bulacan",
+  "cat": "fun",
+  "floor": "Basement",
+  "src": "gmaps-directory",
+  "ref": "7 Queen Bingo Palace"
+ },
+ {
+  "name": "7-Eleven",
+  "mall": "tanauan",
+  "cat": "grocery",
+  "floor": "",
+  "src": "gmaps-search",
+  "ref": "7-Eleven 863 - Tanauan 4"
+ },
+ {
+  "name": "Acebedo Optical",
+  "mall": "baclaran",
+  "cat": "beauty",
+  "floor": "",
+  "src": "legacy",
+  "ref": "victoryfoodmarket.html (images/vfm3.jpg)"
+ },
+ {
+  "name": "AcquaSuisse",
+  "mall": "tanauan",
+  "cat": "beauty",
+  "floor": "Ground floor",
+  "src": "gmaps-directory",
+  "ref": "AcquaSuisse - Victory Mall Tanauan"
+ },
+ {
+  "name": "Adrian & Kaye RTW",
+  "mall": "antipolo",
+  "cat": "fashion",
+  "floor": "",
+  "src": "gmaps-directory",
+  "ref": "Adrian & Kaye RTW"
+ },
+ {
+  "name": "AE Ameu American and European Brands",
+  "mall": "antipolo",
+  "cat": "fashion",
+  "floor": "",
+  "src": "gmaps-directory",
+  "ref": "AE Ameu American And European Brands"
+ },
+ {
+  "name": "Aficionado Germany Perfume",
+  "mall": "antipolo",
+  "cat": "beauty",
+  "floor": "",
+  "src": "gmaps-directory",
+  "ref": "Aficionado Germany Perfume"
+ },
+ {
+  "name": "Aling Maring's Special Suman",
+  "mall": "antipolo",
+  "cat": "food",
+  "floor": "",
+  "src": "gmaps-directory",
+  "ref": "Aling Maring's Special Suman With Langka"
+ },
+ {
+  "name": "Alpre Enterprises",
+  "mall": "pasay",
+  "cat": "food",
+  "floor": "Ground floor",
+  "src": "gmaps-directory",
+  "ref": "Alpre Enterprises ‐ Pasay City Mall"
+ },
+ {
+  "name": "Angel's Pizza",
+  "mall": "guagua",
+  "cat": "food",
+  "floor": "Ground floor",
+  "src": "gmaps-search",
+  "ref": "Angel's Pizza - Guagua, Pampanga"
+ },
+ {
+  "name": "Ansari",
+  "mall": "antipolo",
+  "cat": "fashion",
+  "floor": "",
+  "src": "gmaps-directory",
+  "ref": "Ansari"
+ },
+ {
+  "name": "Apostolic Travel & Tours",
+  "mall": "pasay",
+  "cat": "services",
+  "floor": "2nd floor",
+  "src": "gmaps-directory",
+  "ref": "Apostolic Travel & Tours"
+ },
+ {
+  "name": "April's RTW",
+  "mall": "antipolo",
+  "cat": "fashion",
+  "floor": "",
+  "src": "gmaps-directory",
+  "ref": "April's RTW"
+ },
+ {
+  "name": "Arnida's Alteration Shop",
+  "mall": "pasay",
+  "cat": "services",
+  "floor": "2nd floor",
+  "src": "gmaps-directory",
+  "ref": "Arnida's Alteration Shop"
+ },
+ {
+  "name": "Art Box",
+  "mall": "baclaran",
+  "cat": "fun",
+  "floor": "",
+  "src": "legacy",
+  "ref": "victoryfoodmarket.html (images/vfm3.jpg)"
+ },
+ {
+  "name": "AV Dental Alley Clinic",
+  "mall": "pasay",
+  "cat": "beauty",
+  "floor": "Ground floor",
+  "src": "gmaps-directory",
+  "ref": "AV Dental Alley Clinic"
+ },
+ {
+  "name": "AYA Embroidery Service",
+  "mall": "quiapo",
+  "cat": "services",
+  "floor": "",
+  "src": "gmaps-search",
+  "ref": "AYA Embroidery Service"
+ },
+ {
+  "name": "Bakerite Bakery",
+  "mall": "quiapo",
+  "cat": "food",
+  "floor": "",
+  "src": "legacy",
+  "ref": "victorylacsonunderpass.html (images/vluads1.jpg, vluads2.jpg)"
+ },
+ {
+  "name": "Bakers' Fair",
+  "mall": "antipolo",
+  "cat": "food",
+  "floor": "",
+  "src": "gmaps-directory",
+  "ref": "Bakers' Fair - Antipolo",
+  "photo": "vpsslide17-2"
+ },
+ {
+  "name": "Bakers' Fair",
+  "mall": "baclaran",
+  "cat": "food",
+  "floor": "",
+  "src": "legacy",
+  "ref": "victoryfoodmarket.html (images/vfm3.jpg)"
+ },
+ {
+  "name": "Bakers' Fair",
+  "mall": "bulacan",
+  "cat": "food",
+  "floor": "Lower ground floor",
+  "src": "gmaps-directory",
+  "ref": "Bakers' Fair - Victory Town Center (VTC)"
+ },
+ {
+  "name": "Bakers' Fair",
+  "mall": "guagua",
+  "cat": "food",
+  "floor": "",
+  "src": "gmaps-search",
+  "ref": "Bakers Fair - Guagua"
+ },
+ {
+  "name": "Bakers' Fair",
+  "mall": "pasay",
+  "cat": "food",
+  "floor": "",
+  "src": "gmaps-directory",
+  "ref": "Bakers' Fair Libertad Victory Mall",
+  "photo": "vpmslide-2"
+ },
+ {
+  "name": "Bakers' Fair",
+  "mall": "quiapo",
+  "cat": "food",
+  "floor": "",
+  "src": "gmaps-search",
+  "ref": "Baker's Fair - Lacson"
+ },
+ {
+  "name": "Bakers' Fair",
+  "mall": "tanauan",
+  "cat": "food",
+  "floor": "Ground floor",
+  "src": "gmaps-directory",
+  "ref": "Bakers' Fair -Tanauan"
+ },
+ {
+  "name": "Barrientos Dental Clinic",
+  "mall": "bulacan",
+  "cat": "beauty",
+  "floor": "",
+  "src": "gmaps-directory",
+  "ref": "Barrientos Dental Clinic"
+ },
+ {
+  "name": "BDO",
+  "mall": "guagua",
+  "cat": "services",
+  "floor": "",
+  "src": "gmaps-search",
+  "ref": "BDO Pampanga - Guagua Victory Mall"
+ },
+ {
+  "name": "BDO ATM",
+  "mall": "antipolo",
+  "cat": "services",
+  "floor": "Ground floor",
+  "src": "gmaps-directory",
+  "ref": "BDO ATM"
+ },
+ {
+  "name": "BDO ATM",
+  "mall": "pasay",
+  "cat": "services",
+  "floor": "",
+  "src": "gmaps-directory",
+  "ref": "BDO ATM"
+ },
+ {
+  "name": "BDO ATM",
+  "mall": "tanauan",
+  "cat": "services",
+  "floor": "Ground floor",
+  "src": "gmaps-directory",
+  "ref": "BDO Savemore Victory Mall Tanauan ATM"
+ },
+ {
+  "name": "Beauche International",
+  "mall": "antipolo",
+  "cat": "beauty",
+  "floor": "",
+  "src": "gmaps-directory",
+  "ref": "Beauche International"
+ },
+ {
+  "name": "Bente Silog",
+  "mall": "quiapo",
+  "cat": "food",
+  "floor": "",
+  "src": "legacy",
+  "ref": "victorylacsonunderpass.html (images/vluads1.jpg, vluads2.jpg)"
+ },
+ {
+  "name": "Best Fruitas / Best Bloom",
+  "mall": "bulacan",
+  "cat": "food",
+  "floor": "",
+  "src": "gmaps-directory",
+  "ref": "Best Fruitas/Best Bloom"
+ },
+ {
+  "name": "Beunesse Salon",
+  "mall": "antipolo",
+  "cat": "beauty",
+  "floor": "",
+  "src": "gmaps-directory",
+  "ref": "Beunesse Salon"
+ },
+ {
+  "name": "Big Shot Bingo",
+  "mall": "pasay",
+  "cat": "fun",
+  "floor": "Ground floor",
+  "src": "gmaps-directory",
+  "ref": "Big Shot Bingo Corporation - Pasay"
+ },
+ {
+  "name": "Binalot",
+  "mall": "antipolo",
+  "cat": "food",
+  "floor": "",
+  "src": "gmaps-directory",
+  "ref": "Binalot (Victory Mall) Antipolo"
+ },
+ {
+  "name": "Binalot",
+  "mall": "pasay",
+  "cat": "food",
+  "floor": "",
+  "src": "gmaps-directory",
+  "ref": "Binalot Victory Mall Pasay"
+ },
+ {
+  "name": "Bingo Boutique",
+  "mall": "lemery",
+  "cat": "fun",
+  "floor": "",
+  "src": "legacy",
+  "ref": "victorytowncenterlemery.html, whatsnewvtcl.html"
+ },
+ {
+  "name": "BingoPlus",
+  "mall": "pasay",
+  "cat": "fun",
+  "floor": "Ground floor",
+  "src": "gmaps-directory",
+  "ref": "BìngoPlus Pasay City Mall"
+ },
+ {
+  "name": "Bizaare",
+  "mall": "antipolo",
+  "cat": "fashion",
+  "floor": "",
+  "src": "gmaps-directory",
+  "ref": "Bizaare",
+  "photo": "vpsslide5-2"
+ },
+ {
+  "name": "Black Cat Nails & Footcare Salon",
+  "mall": "baclaran",
+  "cat": "beauty",
+  "floor": "",
+  "src": "legacy",
+  "ref": "victoryfoodmarket.html (images/vfm3.jpg)"
+ },
+ {
+  "name": "BNY The Hip Shop",
+  "mall": "antipolo",
+  "cat": "fashion",
+  "floor": "",
+  "src": "gmaps-directory",
+  "ref": "The Hipshop",
+  "photo": "vpsslide19-1"
+ },
+ {
+  "name": "BonChon",
+  "mall": "tanauan",
+  "cat": "food",
+  "floor": "",
+  "src": "gmaps-directory",
+  "ref": "Bon Chon"
+ },
+ {
+  "name": "Boulangerie22",
+  "mall": "antipolo",
+  "cat": "food",
+  "floor": "Ground floor",
+  "src": "gmaps-directory",
+  "ref": "Boulangerie22 - Antipolo Victory Mall"
+ },
+ {
+  "name": "Brgy. Silog Express",
+  "mall": "pasay",
+  "cat": "food",
+  "floor": "",
+  "src": "gmaps-directory",
+  "ref": "Brgy. Silog Express"
+ },
+ {
+  "name": "Bum",
+  "mall": "antipolo",
+  "cat": "fashion",
+  "floor": "",
+  "src": "gmaps-directory",
+  "ref": "Bum"
+ },
+ {
+  "name": "Carla's Clay Creation",
+  "mall": "antipolo",
+  "cat": "fashion",
+  "floor": "",
+  "src": "gmaps-directory",
+  "ref": "Carla's Clay Creation"
+ },
+ {
+  "name": "Carmen",
+  "mall": "antipolo",
+  "cat": "food",
+  "floor": "",
+  "src": "gmaps-directory",
+  "ref": "Carmen"
+ },
+ {
+  "name": "Carranza Skin Solutions Derm Spa",
+  "mall": "pasay",
+  "cat": "beauty",
+  "floor": "2nd floor",
+  "src": "gmaps-directory",
+  "ref": "Carranza Skin Solutions Derm Spa"
+ },
+ {
+  "name": "Cebuana Lhuillier",
+  "mall": "antipolo",
+  "cat": "services",
+  "floor": "",
+  "src": "gmaps-directory",
+  "ref": "Cebuana Lhuillier Pawnshop - Victory Mall Antipolo",
+  "photo": "vpsslide23-2"
+ },
+ {
+  "name": "Cebuana Lhuillier",
+  "mall": "baclaran",
+  "cat": "services",
+  "floor": "",
+  "src": "legacy",
+  "ref": "victoryfoodmarket.html (images/vfm3.jpg)"
+ },
+ {
+  "name": "Cebuana Lhuillier",
+  "mall": "bulacan",
+  "cat": "services",
+  "floor": "Mezzanine",
+  "src": "gmaps-directory",
+  "ref": "Cebuana Lhuillier Pawnshop - Victory Town Center",
+  "photo": "vtcbslide5-1"
+ },
+ {
+  "name": "Cha's Gift Shop",
+  "mall": "tanauan",
+  "cat": "gifts",
+  "floor": "",
+  "src": "gmaps-directory",
+  "ref": "Cha's Gift Shop"
+ },
+ {
+  "name": "Chimmy",
+  "mall": "antipolo",
+  "cat": "food",
+  "floor": "2nd floor",
+  "src": "gmaps-directory",
+  "ref": "Chimmy X Giga Takoyaki- Victory Park Mall"
+ },
+ {
+  "name": "Chimmy",
+  "mall": "pasay",
+  "cat": "food",
+  "floor": "",
+  "src": "gmaps-directory",
+  "ref": "Chimmy - Victory Pasay Mall"
+ },
+ {
+  "name": "Chingu Self Photo Studio",
+  "mall": "tanauan",
+  "cat": "services",
+  "floor": "2nd floor",
+  "src": "gmaps-search",
+  "ref": "Chingu Self Photo Studio (Tanauan)"
+ },
+ {
+  "name": "Chowking",
+  "mall": "tanauan",
+  "cat": "food",
+  "floor": "",
+  "src": "gmaps-directory",
+  "ref": "Chowking"
+ },
+ {
+  "name": "Citimart Supermarket",
+  "mall": "lemery",
+  "cat": "grocery",
+  "floor": "",
+  "src": "legacy",
+  "ref": "victorytowncenterlemery.html, whatsnewvtcl.html"
+ },
+ {
+  "name": "CompuClinic Enterprises",
+  "mall": "bulacan",
+  "cat": "tech",
+  "floor": "Mezzanine",
+  "src": "gmaps-directory",
+  "ref": "CompuClinic Enterprises"
+ },
+ {
+  "name": "Compville Computer Sales & Services",
+  "mall": "pasay",
+  "cat": "tech",
+  "floor": "Ground floor",
+  "src": "gmaps-directory",
+  "ref": "Compville Computer Sales & Services - Pasay City Mall"
+ },
+ {
+  "name": "Cristy L. Suman, Kasoy, Kalamay",
+  "mall": "antipolo",
+  "cat": "food",
+  "floor": "",
+  "src": "gmaps-directory",
+  "ref": "Cristy L. Suman, Kasoy,Kalamay ATBP"
+ },
+ {
+  "name": "Crystalderm",
+  "mall": "antipolo",
+  "cat": "beauty",
+  "floor": "",
+  "src": "gmaps-directory",
+  "ref": "Crystalderm"
+ },
+ {
+  "name": "Dairy Queen",
+  "mall": "tanauan",
+  "cat": "food",
+  "floor": "Ground floor",
+  "src": "gmaps-directory",
+  "ref": "Dairy Queen"
+ },
+ {
+  "name": "Dalagita",
+  "mall": "antipolo",
+  "cat": "fashion",
+  "floor": "",
+  "src": "gmaps-directory",
+  "ref": "Dalagita"
+ },
+ {
+  "name": "Diosa Bags and Wallet",
+  "mall": "antipolo",
+  "cat": "fashion",
+  "floor": "",
+  "src": "gmaps-directory",
+  "ref": "Diosa Bags And Wallet"
+ },
+ {
+  "name": "Ditche",
+  "mall": "antipolo",
+  "cat": "food",
+  "floor": "",
+  "src": "gmaps-directory",
+  "ref": "Ditche"
+ },
+ {
+  "name": "DIY Hardware",
+  "mall": "tanauan",
+  "cat": "home",
+  "floor": "Ground floor",
+  "src": "gmaps-directory",
+  "ref": "DIY Hardware- Tanuan"
+ },
+ {
+  "name": "DIY Shop",
+  "mall": "bulacan",
+  "cat": "home",
+  "floor": "",
+  "src": "gmaps-directory",
+  "ref": "DIY Shop",
+  "photo": "vtcslide8-3"
+ },
+ {
+  "name": "Domino's Pizza",
+  "mall": "antipolo",
+  "cat": "food",
+  "floor": "",
+  "src": "gmaps-search",
+  "ref": "Domino's Pizza - Victory Park Antipolo"
+ },
+ {
+  "name": "Dr. Tooth Smile Dental Clinic",
+  "mall": "antipolo",
+  "cat": "beauty",
+  "floor": "Lower ground floor",
+  "src": "gmaps-directory",
+  "ref": "Dr. Tooth Smile Dental Clinic"
+ },
+ {
+  "name": "Dunkin'",
+  "mall": "bulacan",
+  "cat": "food",
+  "floor": "",
+  "src": "gmaps-directory",
+  "ref": "Dunkin Donuts"
+ },
+ {
+  "name": "El Costura",
+  "mall": "tanauan",
+  "cat": "fashion",
+  "floor": "",
+  "src": "gmaps-directory",
+  "ref": "El Costura"
+ },
+ {
+  "name": "Elitech",
+  "mall": "baclaran",
+  "cat": "tech",
+  "floor": "",
+  "src": "legacy",
+  "ref": "victoryfoodmarket.html (images/vfm3.jpg)"
+ },
+ {
+  "name": "Eng Bee Tin",
+  "mall": "baclaran",
+  "cat": "food",
+  "floor": "",
+  "src": "legacy",
+  "ref": "victoryfoodmarket.html (images/vfm3.jpg)"
+ },
+ {
+  "name": "Eng Bee Tin",
+  "mall": "quiapo",
+  "cat": "food",
+  "floor": "",
+  "src": "legacy",
+  "ref": "victorylacsonunderpass.html (images/vluads1.jpg, vluads2.jpg)"
+ },
+ {
+  "name": "EO Executive Optical",
+  "mall": "guagua",
+  "cat": "beauty",
+  "floor": "",
+  "src": "gmaps-search",
+  "ref": "EO Executive Optical - Victory Mall Guagua"
+ },
+ {
+  "name": "EO Executive Optical",
+  "mall": "tanauan",
+  "cat": "beauty",
+  "floor": "Ground floor",
+  "src": "gmaps-directory",
+  "ref": "EO Executive Optical - Victory Mall Tanauan"
+ },
+ {
+  "name": "Euronet ATM",
+  "mall": "antipolo",
+  "cat": "services",
+  "floor": "",
+  "src": "gmaps-directory",
+  "ref": "Euronet ATM"
+ },
+ {
+  "name": "Evelyn's RTW",
+  "mall": "antipolo",
+  "cat": "fashion",
+  "floor": "",
+  "src": "gmaps-directory",
+  "ref": "Evelyn's RTW"
+ },
+ {
+  "name": "Expressions",
+  "mall": "pasay",
+  "cat": "gifts",
+  "floor": "2nd floor",
+  "src": "gmaps-directory",
+  "ref": "Expressions",
+  "photo": "vpmslide011-2"
+ },
+ {
+  "name": "Expressions",
+  "mall": "tanauan",
+  "cat": "gifts",
+  "floor": "",
+  "src": "gmaps-directory",
+  "ref": "Expressions Victory Mall Tanauan"
+ },
+ {
+  "name": "EZ Shop",
+  "mall": "baclaran",
+  "cat": "home",
+  "floor": "",
+  "src": "legacy",
+  "ref": "victoryfoodmarket.html (images/vfm3.jpg)"
+ },
+ {
+  "name": "Famous Belgian Waffles",
+  "mall": "pasay",
+  "cat": "food",
+  "floor": "2nd floor",
+  "src": "gmaps-directory",
+  "ref": "Famous Belgian Waffles Victory Pasay Mall"
+ },
+ {
+  "name": "FC Home Center",
+  "mall": "lemery",
+  "cat": "home",
+  "floor": "",
+  "src": "legacy",
+  "ref": "victorytowncenterlemery.html, whatsnewvtcl.html"
+ },
+ {
+  "name": "Fern-C",
+  "mall": "antipolo",
+  "cat": "beauty",
+  "floor": "",
+  "src": "gmaps-directory",
+  "ref": "Fern-C"
+ },
+ {
+  "name": "FGDM Advertising",
+  "mall": "pasay",
+  "cat": "services",
+  "floor": "",
+  "src": "gmaps-directory",
+  "ref": "FGDM Advertising - Victory Pasay Mall"
+ },
+ {
+  "name": "Foodbait",
+  "mall": "tanauan",
+  "cat": "food",
+  "floor": "",
+  "src": "gmaps-search",
+  "ref": "Foodbait"
+ },
+ {
+  "name": "Foss Coffee",
+  "mall": "pasay",
+  "cat": "food",
+  "floor": "",
+  "src": "gmaps-directory",
+  "ref": "Foss Coffee"
+ },
+ {
+  "name": "Francine Reinald T-Shirt Store",
+  "mall": "tanauan",
+  "cat": "fashion",
+  "floor": "2nd floor",
+  "src": "gmaps-directory",
+  "ref": "Francine Reinald T-Shirt Store"
+ },
+ {
+  "name": "Fresh Buko",
+  "mall": "quiapo",
+  "cat": "food",
+  "floor": "",
+  "src": "legacy",
+  "ref": "victorylacsonunderpass.html (images/vluads1.jpg, vluads2.jpg)"
+ },
+ {
+  "name": "Frialde Gadgets",
+  "mall": "antipolo",
+  "cat": "tech",
+  "floor": "",
+  "src": "gmaps-directory",
+  "ref": "Frialde Gadgets"
+ },
+ {
+  "name": "Fruitas",
+  "mall": "antipolo",
+  "cat": "food",
+  "floor": "",
+  "src": "gmaps-directory",
+  "ref": "Fruitas",
+  "photo": "vpsslide26-2"
+ },
+ {
+  "name": "Gang Okarin Sizzling",
+  "mall": "guagua",
+  "cat": "food",
+  "floor": "3rd floor",
+  "src": "gmaps-search",
+  "ref": "Gang Okarin Sizzling"
+ },
+ {
+  "name": "Generika Drugstore",
+  "mall": "bulacan",
+  "cat": "beauty",
+  "floor": "",
+  "src": "gmaps-directory",
+  "ref": "Generika Drugstore",
+  "photo": "vtcslide1-2"
+ },
+ {
+  "name": "Gifts for Keeps",
+  "mall": "pasay",
+  "cat": "gifts",
+  "floor": "2nd floor",
+  "src": "gmaps-directory",
+  "ref": "Gifts for Keeps"
+ },
+ {
+  "name": "Giligan's",
+  "mall": "guagua",
+  "cat": "food",
+  "floor": "Ground floor",
+  "src": "gmaps-search",
+  "ref": "Giligan's"
+ },
+ {
+  "name": "Goldilocks",
+  "mall": "bulacan",
+  "cat": "food",
+  "floor": "",
+  "src": "gmaps-directory",
+  "ref": "Goldilocks",
+  "photo": "vtcslide1-3"
+ },
+ {
+  "name": "Goldilocks",
+  "mall": "tanauan",
+  "cat": "food",
+  "floor": "",
+  "src": "gmaps-directory",
+  "ref": "Goldilocks Savemore Tanauan"
+ },
+ {
+  "name": "Gong cha",
+  "mall": "bulacan",
+  "cat": "food",
+  "floor": "",
+  "src": "gmaps-directory",
+  "ref": "Gong cha Victory Town Center SJDM"
+ },
+ {
+  "name": "Gong cha",
+  "mall": "tanauan",
+  "cat": "food",
+  "floor": "",
+  "src": "gmaps-directory",
+  "ref": "Gong cha Victory Mall Tanauan"
+ },
+ {
+  "name": "Goya Cellphone and Laptop Repair",
+  "mall": "tanauan",
+  "cat": "tech",
+  "floor": "2nd floor",
+  "src": "gmaps-search",
+  "ref": "Goya Cellphone And Laptop Repair Shop"
+ },
+ {
+  "name": "Great Shakes",
+  "mall": "quiapo",
+  "cat": "food",
+  "floor": "",
+  "src": "gmaps-search",
+  "ref": "Great Shakes Corporation"
+ },
+ {
+  "name": "Greentab (DITO Partner Store)",
+  "mall": "tanauan",
+  "cat": "tech",
+  "floor": "",
+  "src": "gmaps-directory",
+  "ref": "Greentab (DITO Telecommunity Partner Store)"
+ },
+ {
+  "name": "Greenwich",
+  "mall": "pasay",
+  "cat": "food",
+  "floor": "Ground floor",
+  "src": "gmaps-directory",
+  "ref": "Greenwich",
+  "photo": "vpmslide1-2"
+ },
+ {
+  "name": "Guding's Beauty Supply and Vaciador",
+  "mall": "tanauan",
+  "cat": "beauty",
+  "floor": "2nd floor",
+  "src": "gmaps-directory",
+  "ref": "Guding's Beauty Supply And Vaciador"
+ },
+ {
+  "name": "Gulle's Collection",
+  "mall": "tanauan",
+  "cat": "fashion",
+  "floor": "",
+  "src": "gmaps-directory",
+  "ref": "Gulle's Collection"
+ },
+ {
+  "name": "Haircut Salon",
+  "mall": "antipolo",
+  "cat": "beauty",
+  "floor": "",
+  "src": "gmaps-directory",
+  "ref": "Hair Cut",
+  "photo": "vpsslide22-1"
+ },
+ {
+  "name": "Hap Chan",
+  "mall": "antipolo",
+  "cat": "food",
+  "floor": "",
+  "src": "gmaps-directory",
+  "ref": "Hap Chan"
+ },
+ {
+  "name": "Hap Chan",
+  "mall": "guagua",
+  "cat": "food",
+  "floor": "Ground floor",
+  "src": "gmaps-search",
+  "ref": "Hap Chan"
+ },
+ {
+  "name": "Haro-Haro",
+  "mall": "pasay",
+  "cat": "food",
+  "floor": "",
+  "src": "gmaps-directory",
+  "ref": "Haro-Haro Victory Pasay Mall"
+ },
+ {
+  "name": "HBC",
+  "mall": "baclaran",
+  "cat": "beauty",
+  "floor": "",
+  "src": "legacy",
+  "ref": "victoryfoodmarket.html (images/vfm3.jpg)"
+ },
+ {
+  "name": "HBC",
+  "mall": "pasay",
+  "cat": "beauty",
+  "floor": "",
+  "src": "gmaps-directory",
+  "ref": "HBC",
+  "photo": "vpmslide17-2"
+ },
+ {
+  "name": "Hendison Shoe Plaza",
+  "mall": "lemery",
+  "cat": "fashion",
+  "floor": "",
+  "src": "legacy",
+  "ref": "victorytowncenterlemery.html, whatsnewvtcl.html"
+ },
+ {
+  "name": "HLML Barber Shop",
+  "mall": "pasay",
+  "cat": "beauty",
+  "floor": "",
+  "src": "gmaps-directory",
+  "ref": "HLML Barber Shop"
+ },
+ {
+  "name": "House of Dumplings",
+  "mall": "antipolo",
+  "cat": "food",
+  "floor": "",
+  "src": "gmaps-directory",
+  "ref": "House of Dumplings"
+ },
+ {
+  "name": "Huawei Experience Store",
+  "mall": "tanauan",
+  "cat": "tech",
+  "floor": "2nd floor",
+  "src": "gmaps-search",
+  "ref": "Huawei Experience Store Victory Mall Tanauan with Service Collection Point"
+ },
+ {
+  "name": "I Love Milktea",
+  "mall": "pasay",
+  "cat": "food",
+  "floor": "",
+  "src": "gmaps-directory",
+  "ref": "I LOVE MILKTEA VICTORY PASAY MALL"
+ },
+ {
+  "name": "iCut Encarnacion Francisco Salon",
+  "mall": "baclaran",
+  "cat": "beauty",
+  "floor": "",
+  "src": "legacy",
+  "ref": "victoryfoodmarket.html (images/vfm3.jpg)"
+ },
+ {
+  "name": "Infinitea",
+  "mall": "baclaran",
+  "cat": "food",
+  "floor": "",
+  "src": "legacy",
+  "ref": "victoryfoodmarket.html (images/vfm3.jpg)"
+ },
+ {
+  "name": "Japan Home Centre",
+  "mall": "antipolo",
+  "cat": "home",
+  "floor": "Ground floor",
+  "src": "gmaps-directory",
+  "ref": "Japan Home Center - Victory Mall Antipolo",
+  "photo": "vpsslide2-3"
+ },
+ {
+  "name": "JDZ ElevaTech Gadget Store",
+  "mall": "pasay",
+  "cat": "tech",
+  "floor": "",
+  "src": "gmaps-directory",
+  "ref": "JDZ ElevaTech Gadget Store - Pasay"
+ },
+ {
+  "name": "JEL Ticketing Services",
+  "mall": "antipolo",
+  "cat": "services",
+  "floor": "Lower ground floor",
+  "src": "gmaps-search",
+  "ref": "JEL Ticketing Services"
+ },
+ {
+  "name": "Jollibee",
+  "mall": "tanauan",
+  "cat": "food",
+  "floor": "",
+  "src": "gmaps-directory",
+  "ref": "Jollibee Victory Mall Tanauan"
+ },
+ {
+  "name": "Jolly Panda Land",
+  "mall": "antipolo",
+  "cat": "fun",
+  "floor": "2nd floor",
+  "src": "gmaps-directory",
+  "ref": "Jolly Panda Land"
+ },
+ {
+  "name": "Jomskie Cellphone Repair Shop",
+  "mall": "bulacan",
+  "cat": "tech",
+  "floor": "",
+  "src": "gmaps-directory",
+  "ref": "Jomskie advance tools cellphone repair shop"
+ },
+ {
+  "name": "Juices ni Bossing",
+  "mall": "antipolo",
+  "cat": "food",
+  "floor": "",
+  "src": "gmaps-directory",
+  "ref": "Juices Ni Bossing"
+ },
+ {
+  "name": "Ka Baby",
+  "mall": "antipolo",
+  "cat": "food",
+  "floor": "",
+  "src": "gmaps-directory",
+  "ref": "Ka Baby"
+ },
+ {
+  "name": "Ka Violy's",
+  "mall": "antipolo",
+  "cat": "food",
+  "floor": "",
+  "src": "gmaps-directory",
+  "ref": "Ka Violy's"
+ },
+ {
+  "name": "Kabireng Store",
+  "mall": "tanauan",
+  "cat": "grocery",
+  "floor": "",
+  "src": "gmaps-directory",
+  "ref": "Kabireng Store"
+ },
+ {
+  "name": "Kambal Pandesal",
+  "mall": "lemery",
+  "cat": "food",
+  "floor": "",
+  "src": "legacy",
+  "ref": "victorytowncenterlemery.html, whatsnewvtcl.html"
+ },
+ {
+  "name": "Kawaii RTW",
+  "mall": "antipolo",
+  "cat": "fashion",
+  "floor": "",
+  "src": "gmaps-directory",
+  "ref": "Kawaii Rtw"
+ },
+ {
+  "name": "Kegg",
+  "mall": "tanauan",
+  "cat": "food",
+  "floor": "",
+  "src": "gmaps-directory",
+  "ref": "Kegg Victory Mall Tanauan City"
+ },
+ {
+  "name": "Kenko World",
+  "mall": "antipolo",
+  "cat": "gifts",
+  "floor": "3rd floor",
+  "src": "gmaps-directory",
+  "ref": "Kenko World"
+ },
+ {
+  "name": "Kettle Korn",
+  "mall": "bulacan",
+  "cat": "food",
+  "floor": "",
+  "src": "gmaps-directory",
+  "ref": "Kettle Korn"
+ },
+ {
+  "name": "KFC",
+  "mall": "pasay",
+  "cat": "food",
+  "floor": "Mezzanine",
+  "src": "gmaps-directory",
+  "ref": "KFC VICTORY PASAY CITY MALL",
+  "photo": "vpmslide-1"
+ },
+ {
+  "name": "King's Bakeshop",
+  "mall": "baclaran",
+  "cat": "food",
+  "floor": "",
+  "src": "legacy",
+  "ref": "victoryfoodmarket.html (images/vfm3.jpg)"
+ },
+ {
+  "name": "King's Bakeshop",
+  "mall": "pasay",
+  "cat": "food",
+  "floor": "Ground floor",
+  "src": "gmaps-directory",
+  "ref": "KING'S BAKESHOP | Victory Mall Pasay"
+ },
+ {
+  "name": "KNJ Seoul Mart",
+  "mall": "tanauan",
+  "cat": "grocery",
+  "floor": "",
+  "src": "gmaps-search",
+  "ref": "KNJ Seoul Mart Tanauan"
+ },
+ {
+  "name": "Kowloon House",
+  "mall": "pasay",
+  "cat": "food",
+  "floor": "",
+  "src": "gmaps-directory",
+  "ref": "KOWLOON HOUSE LIBERTAD JR (AJJA DIMSUM & NOODLES FOOD HOUSE)"
+ },
+ {
+  "name": "La Postre Filipino",
+  "mall": "bulacan",
+  "cat": "food",
+  "floor": "",
+  "src": "gmaps-directory",
+  "ref": "La Postre Filipino"
+ },
+ {
+  "name": "LBC Express",
+  "mall": "baclaran",
+  "cat": "services",
+  "floor": "",
+  "src": "legacy",
+  "ref": "victoryfoodmarket.html (images/vfm3.jpg)"
+ },
+ {
+  "name": "LBC Express",
+  "mall": "bulacan",
+  "cat": "services",
+  "floor": "",
+  "src": "gmaps-directory",
+  "ref": "LBC sampol"
+ },
+ {
+  "name": "LBC Express",
+  "mall": "pasay",
+  "cat": "services",
+  "floor": "2nd floor",
+  "src": "gmaps-directory",
+  "ref": "LBC Express - Pasay City Mall",
+  "photo": "vpmslide06-2"
+ },
+ {
+  "name": "Lexy's Clothing Shop",
+  "mall": "antipolo",
+  "cat": "fashion",
+  "floor": "",
+  "src": "gmaps-directory",
+  "ref": "Lexy's Clothing Shop"
+ },
+ {
+  "name": "Libertad Police Sub-Station",
+  "mall": "pasay",
+  "cat": "services",
+  "floor": "Ground floor",
+  "src": "gmaps-directory",
+  "ref": "Libertad Police Sub Station"
+ },
+ {
+  "name": "Lugaw Republic",
+  "mall": "quiapo",
+  "cat": "food",
+  "floor": "",
+  "src": "legacy",
+  "ref": "victorylacsonunderpass.html (images/vluads1.jpg, vluads2.jpg)"
+ },
+ {
+  "name": "Lugo Busog Meals",
+  "mall": "quiapo",
+  "cat": "food",
+  "floor": "",
+  "src": "gmaps-search",
+  "ref": "Lugo Busog Meals"
+ },
+ {
+  "name": "M2N RTW",
+  "mall": "quiapo",
+  "cat": "fashion",
+  "floor": "",
+  "src": "legacy",
+  "ref": "victorylacsonunderpass.html (images/vluads1.jpg, vluads2.jpg)"
+ },
+ {
+  "name": "MacabeBest",
+  "mall": "guagua",
+  "cat": "food",
+  "floor": "2nd floor",
+  "src": "gmaps-search",
+  "ref": "MacabeBest - Victory Mall Guagua"
+ },
+ {
+  "name": "MagCar Trading & Bakery Supplies",
+  "mall": "tanauan",
+  "cat": "food",
+  "floor": "Ground floor",
+  "src": "gmaps-directory",
+  "ref": "MagCar Trading & Bakery Supplies"
+ },
+ {
+  "name": "Maldito RTW",
+  "mall": "antipolo",
+  "cat": "fashion",
+  "floor": "",
+  "src": "gmaps-directory",
+  "ref": "Maldito RTW"
+ },
+ {
+  "name": "Mang Inasal",
+  "mall": "bulacan",
+  "cat": "food",
+  "floor": "",
+  "src": "gmaps-directory",
+  "ref": "Mang Inasal",
+  "photo": "vtcslide1-1"
+ },
+ {
+  "name": "Mang Inasal",
+  "mall": "pasay",
+  "cat": "food",
+  "floor": "",
+  "src": "gmaps-directory",
+  "ref": "Mang Inasal Victory Pasay Mall",
+  "photo": "vpmslide1-1"
+ },
+ {
+  "name": "Mang Inasal",
+  "mall": "tanauan",
+  "cat": "food",
+  "floor": "",
+  "src": "gmaps-directory",
+  "ref": "Mang Inasal"
+ },
+ {
+  "name": "Mangiami",
+  "mall": "antipolo",
+  "cat": "food",
+  "floor": "",
+  "src": "gmaps-directory",
+  "ref": "Mangiami"
+ },
+ {
+  "name": "Mango Royal",
+  "mall": "pasay",
+  "cat": "food",
+  "floor": "Ground floor",
+  "src": "gmaps-directory",
+  "ref": "Mango Royal Victory Pasay Mall"
+ },
+ {
+  "name": "Mart One Department Store",
+  "mall": "pasay",
+  "cat": "grocery",
+  "floor": "",
+  "src": "gmaps-directory",
+  "ref": "Mart One Victory Mall Pasay",
+  "photo": "vpmslide19-3"
+ },
+ {
+  "name": "Master Siomai",
+  "mall": "pasay",
+  "cat": "food",
+  "floor": "",
+  "src": "gmaps-directory",
+  "ref": "Master Siomai (Victory Mall Pasay)"
+ },
+ {
+  "name": "Mattanah",
+  "mall": "pasay",
+  "cat": "services",
+  "floor": "Ground floor",
+  "src": "gmaps-directory",
+  "ref": "Mattanah"
+ },
+ {
+  "name": "Mavic and Dong Store",
+  "mall": "tanauan",
+  "cat": "grocery",
+  "floor": "",
+  "src": "gmaps-search",
+  "ref": "Mavic and Dong Store"
+ },
+ {
+  "name": "McDonald's",
+  "mall": "pasay",
+  "cat": "food",
+  "floor": "",
+  "src": "gmaps-directory",
+  "ref": "McDonald's Taft Libertad"
+ },
+ {
+  "name": "Mercury Drug",
+  "mall": "pasay",
+  "cat": "beauty",
+  "floor": "",
+  "src": "gmaps-directory",
+  "ref": "Mercury Drug",
+  "photo": "vpmslide19-1"
+ },
+ {
+  "name": "mi Department Store",
+  "mall": "tanauan",
+  "cat": "grocery",
+  "floor": "2nd floor",
+  "src": "gmaps-directory",
+  "ref": "mi Department Store Victory Mall Tanauan"
+ },
+ {
+  "name": "Minute Burger",
+  "mall": "pasay",
+  "cat": "food",
+  "floor": "",
+  "src": "gmaps-directory",
+  "ref": "Minute Burger Victory Mall Pasay"
+ },
+ {
+  "name": "Mister Donut",
+  "mall": "guagua",
+  "cat": "food",
+  "floor": "Ground floor",
+  "src": "public",
+  "ref": "https://www.engineering10.com/PH/Mexico/1883085308682939/Uprear-Construction-Corporation"
+ },
+ {
+  "name": "Mister Donut",
+  "mall": "tanauan",
+  "cat": "food",
+  "floor": "",
+  "src": "gmaps-directory",
+  "ref": "Mister Donut Victory Mall Tanauan City"
+ },
+ {
+  "name": "Mixue",
+  "mall": "antipolo",
+  "cat": "food",
+  "floor": "",
+  "src": "gmaps-directory",
+  "ref": "Mixue Ice Cream & Tea - Victory Mall Antipolo"
+ },
+ {
+  "name": "Mixue",
+  "mall": "pasay",
+  "cat": "food",
+  "floor": "",
+  "src": "gmaps-directory",
+  "ref": "Mixue Ice Cream & Tea - Victory Pasay Mall"
+ },
+ {
+  "name": "Mixue",
+  "mall": "tanauan",
+  "cat": "food",
+  "floor": "",
+  "src": "gmaps-search",
+  "ref": "Mixue Ice Cream & Tea - Victory Mall Tanauan"
+ },
+ {
+  "name": "Mommy Marvz Tailoring Services",
+  "mall": "pasay",
+  "cat": "services",
+  "floor": "",
+  "src": "gmaps-directory",
+  "ref": "Mommy Marvz Tailoring Services"
+ },
+ {
+  "name": "Momoyo",
+  "mall": "guagua",
+  "cat": "food",
+  "floor": "",
+  "src": "gmaps-search",
+  "ref": "Momoyo Victory Mall Guagua"
+ },
+ {
+  "name": "Momoyo",
+  "mall": "pasay",
+  "cat": "food",
+  "floor": "",
+  "src": "gmaps-directory",
+  "ref": "MOMOYO PASAY VICTORY MALL"
+ },
+ {
+  "name": "Momoyo",
+  "mall": "tanauan",
+  "cat": "food",
+  "floor": "",
+  "src": "gmaps-search",
+  "ref": "Momoyo Ice Cream & Iced Coffee - VMM Tanauan"
+ },
+ {
+  "name": "Monkeys Resto",
+  "mall": "guagua",
+  "cat": "food",
+  "floor": "",
+  "src": "gmaps-search",
+  "ref": "Monkeys Resto Guagua"
+ },
+ {
+  "name": "Mr. Nauman Biryani Restaurant",
+  "mall": "pasay",
+  "cat": "food",
+  "floor": "Ground floor",
+  "src": "gmaps-directory",
+  "ref": "Mr.Nauman.Biryani Restaurant"
+ },
+ {
+  "name": "MR.DIY",
+  "mall": "antipolo",
+  "cat": "home",
+  "floor": "",
+  "src": "gmaps-directory",
+  "ref": "MR.DIY"
+ },
+ {
+  "name": "MR.DIY",
+  "mall": "pasay",
+  "cat": "home",
+  "floor": "2nd floor",
+  "src": "gmaps-directory",
+  "ref": "MR.DIY"
+ },
+ {
+  "name": "MR.DIY",
+  "mall": "tanauan",
+  "cat": "home",
+  "floor": "2nd floor",
+  "src": "gmaps-directory",
+  "ref": "MR.DIY"
+ },
+ {
+  "name": "MRC Toys",
+  "mall": "pasay",
+  "cat": "gifts",
+  "floor": "Ground floor",
+  "src": "gmaps-directory",
+  "ref": "MRC Toys (Collectibles)"
+ },
+ {
+  "name": "Musicero",
+  "mall": "antipolo",
+  "cat": "gifts",
+  "floor": "",
+  "src": "gmaps-directory",
+  "ref": "Musicero"
+ },
+ {
+  "name": "Myla Gumamela",
+  "mall": "antipolo",
+  "cat": "food",
+  "floor": "",
+  "src": "gmaps-directory",
+  "ref": "Myla Gumamela"
+ },
+ {
+  "name": "National Book Store",
+  "mall": "antipolo",
+  "cat": "gifts",
+  "floor": "",
+  "src": "gmaps-directory",
+  "ref": "National Book Store",
+  "photo": "vpsslide12-1"
+ },
+ {
+  "name": "Nhiya HB Consumer Goods",
+  "mall": "tanauan",
+  "cat": "home",
+  "floor": "2nd floor",
+  "src": "gmaps-directory",
+  "ref": "Nhiya HB Consumer Goods Retailing"
+ },
+ {
+  "name": "Noemi Special Suman, Kasoy, Kalamay",
+  "mall": "antipolo",
+  "cat": "food",
+  "floor": "",
+  "src": "gmaps-directory",
+  "ref": "Noemi Special Suman,kasoy,kalamay Atbp."
+ },
+ {
+  "name": "Noime Religious Article",
+  "mall": "antipolo",
+  "cat": "gifts",
+  "floor": "",
+  "src": "gmaps-directory",
+  "ref": "Noime Religious Article"
+ },
+ {
+  "name": "Noodle House",
+  "mall": "bulacan",
+  "cat": "food",
+  "floor": "",
+  "src": "gmaps-directory",
+  "ref": "NOODLE HOUSE"
+ },
+ {
+  "name": "Noodle House",
+  "mall": "tanauan",
+  "cat": "food",
+  "floor": "2nd floor",
+  "src": "gmaps-directory",
+  "ref": "NOODLEHOUSE(JDVC FOODCART)"
+ },
+ {
+  "name": "One Vape",
+  "mall": "antipolo",
+  "cat": "services",
+  "floor": "",
+  "src": "gmaps-directory",
+  "ref": "One Vape - Victory Park Mall Antipolo"
+ },
+ {
+  "name": "OPPO Concept Store",
+  "mall": "tanauan",
+  "cat": "tech",
+  "floor": "2nd floor",
+  "src": "gmaps-search",
+  "ref": "OPPO CONCEPT STORE - VICTORY MALL & MARKET TANAUAN"
+ },
+ {
+  "name": "OPQ",
+  "mall": "guagua",
+  "cat": "gifts",
+  "floor": "",
+  "src": "gmaps-photo",
+  "ref": "Cover photo on the Victory Mall Guagua Google Maps listing"
+ },
+ {
+  "name": "Ortiz Skin Clinic",
+  "mall": "baclaran",
+  "cat": "beauty",
+  "floor": "",
+  "src": "legacy",
+  "ref": "victoryfoodmarket.html (images/vfm3.jpg)"
+ },
+ {
+  "name": "Panaderia Pantoja",
+  "mall": "tanauan",
+  "cat": "food",
+  "floor": "",
+  "src": "gmaps-directory",
+  "ref": "Panaderia Pantoja Victory Mall Branch"
+ },
+ {
+  "name": "Pancit ng Taga Malabon",
+  "mall": "pasay",
+  "cat": "food",
+  "floor": "",
+  "src": "gmaps-directory",
+  "ref": "Pancit ng taga Malabon"
+ },
+ {
+  "name": "Papa John's",
+  "mall": "baclaran",
+  "cat": "food",
+  "floor": "",
+  "src": "legacy",
+  "ref": "victoryfoodmarket.html (images/vfm3.jpg)"
+ },
+ {
+  "name": "Pascual Watch & Jewelry Repair",
+  "mall": "bulacan",
+  "cat": "services",
+  "floor": "",
+  "src": "gmaps-directory",
+  "ref": "PASCUAL WATCH & JEWELRY REPAIR"
+ },
+ {
+  "name": "Pat's Irene & Cel Beauty Salon",
+  "mall": "tanauan",
+  "cat": "beauty",
+  "floor": "",
+  "src": "gmaps-directory",
+  "ref": "Pat's Irene & Cel Beauty Salon"
+ },
+ {
+  "name": "PBCOM ATM",
+  "mall": "antipolo",
+  "cat": "services",
+  "floor": "",
+  "src": "gmaps-directory",
+  "ref": "Philippine Bank of Communications ATM"
+ },
+ {
+  "name": "PBCOM ATM",
+  "mall": "bulacan",
+  "cat": "services",
+  "floor": "",
+  "src": "gmaps-directory",
+  "ref": "PBCOM Atm"
+ },
+ {
+  "name": "PC Exmes",
+  "mall": "antipolo",
+  "cat": "tech",
+  "floor": "3rd floor",
+  "src": "gmaps-search",
+  "ref": "PC Exmes"
+ },
+ {
+  "name": "Pepa Wings",
+  "mall": "pasay",
+  "cat": "food",
+  "floor": "Ground floor",
+  "src": "gmaps-directory",
+  "ref": "Pepa Wings Victory Pasay Mall"
+ },
+ {
+  "name": "Philippine National Bank",
+  "mall": "tanauan",
+  "cat": "services",
+  "floor": "Ground floor",
+  "src": "gmaps-directory",
+  "ref": "Philippine National Bank -VICTORY MALL, TANAUAN"
+ },
+ {
+  "name": "Pista Food Hall",
+  "mall": "baclaran",
+  "cat": "food",
+  "floor": "5th floor",
+  "src": "gmaps-search",
+  "ref": "Pista Food Hall"
+ },
+ {
+  "name": "Potato Corner",
+  "mall": "antipolo",
+  "cat": "food",
+  "floor": "Lower ground floor",
+  "src": "gmaps-directory",
+  "ref": "Potato Corner"
+ },
+ {
+  "name": "Potato Corner",
+  "mall": "quiapo",
+  "cat": "food",
+  "floor": "",
+  "src": "gmaps-search",
+  "ref": "Potato Corner"
+ },
+ {
+  "name": "Power Mac Center",
+  "mall": "antipolo",
+  "cat": "tech",
+  "floor": "",
+  "src": "gmaps-directory",
+  "ref": "Power Mac Center - Victory Park&Shop Antipolo"
+ },
+ {
+  "name": "Premiere Bank",
+  "mall": "pasay",
+  "cat": "services",
+  "floor": "Ground floor",
+  "src": "gmaps-directory",
+  "ref": "Premiere Bank - Pasay"
+ },
+ {
+  "name": "Prolific Plain Shirts",
+  "mall": "antipolo",
+  "cat": "fashion",
+  "floor": "",
+  "src": "gmaps-directory",
+  "ref": "Prolific Plain Shirts"
+ },
+ {
+  "name": "PSBank ATM",
+  "mall": "antipolo",
+  "cat": "services",
+  "floor": "Ground floor",
+  "src": "gmaps-directory",
+  "ref": "PSBank ATM"
+ },
+ {
+  "name": "PSBank ATM",
+  "mall": "pasay",
+  "cat": "services",
+  "floor": "Ground floor",
+  "src": "gmaps-directory",
+  "ref": "PS Bank ATM - Victory Pasay Mall"
+ },
+ {
+  "name": "Puregold Jr.",
+  "mall": "antipolo",
+  "cat": "grocery",
+  "floor": "",
+  "src": "gmaps-directory",
+  "ref": "Puregold Jr. - Antipolo",
+  "photo": "vpsslide1-3"
+ },
+ {
+  "name": "Puregold Jr.",
+  "mall": "bulacan",
+  "cat": "grocery",
+  "floor": "",
+  "src": "gmaps-directory",
+  "ref": "Puregold Jr. - San Jose Del Monte",
+  "photo": "vtcbslide1-1"
+ },
+ {
+  "name": "Puregold Jr.",
+  "mall": "pasay",
+  "cat": "grocery",
+  "floor": "",
+  "src": "gmaps-directory",
+  "ref": "Puregold Jr. VICTORY PASAY MALL",
+  "photo": "vpmslide1-3"
+ },
+ {
+  "name": "R. Tenorio-Talicuran Dental Clinic",
+  "mall": "tanauan",
+  "cat": "beauty",
+  "floor": "",
+  "src": "gmaps-directory",
+  "ref": "R. Tenorio - Talicuran Dental Clinic"
+ },
+ {
+  "name": "Rasnor RTW Collection",
+  "mall": "antipolo",
+  "cat": "fashion",
+  "floor": "",
+  "src": "gmaps-directory",
+  "ref": "Rasnor RTW Collection"
+ },
+ {
+  "name": "Razen Footwear",
+  "mall": "quiapo",
+  "cat": "fashion",
+  "floor": "",
+  "src": "legacy",
+  "ref": "victorylacsonunderpass.html (images/vluads1.jpg, vluads2.jpg)"
+ },
+ {
+  "name": "Razon's by Glenn",
+  "mall": "bulacan",
+  "cat": "food",
+  "floor": "",
+  "src": "gmaps-directory",
+  "ref": "Razon's By Glenn"
+ },
+ {
+  "name": "Razon's Halo-Halo",
+  "mall": "quiapo",
+  "cat": "food",
+  "floor": "",
+  "src": "legacy",
+  "ref": "victorylacsonunderpass.html (images/vluads1.jpg, vluads2.jpg)"
+ },
+ {
+  "name": "Razon's of Guagua",
+  "mall": "antipolo",
+  "cat": "food",
+  "floor": "",
+  "src": "gmaps-directory",
+  "ref": "Razon's Of Guagua",
+  "photo": "vpsslide17-3"
+ },
+ {
+  "name": "Razta Tattoo Shop",
+  "mall": "bulacan",
+  "cat": "beauty",
+  "floor": "",
+  "src": "gmaps-directory",
+  "ref": "Razta tattoo shop"
+ },
+ {
+  "name": "RBX Rice in a Box",
+  "mall": "antipolo",
+  "cat": "food",
+  "floor": "",
+  "src": "gmaps-directory",
+  "ref": "RBX Rice In A Box"
+ },
+ {
+  "name": "RBX Rice in a Box",
+  "mall": "pasay",
+  "cat": "food",
+  "floor": "",
+  "src": "gmaps-directory",
+  "ref": "RBX"
+ },
+ {
+  "name": "RBX Rice in a Box",
+  "mall": "quiapo",
+  "cat": "food",
+  "floor": "",
+  "src": "legacy",
+  "ref": "victorylacsonunderpass.html (images/vluads1.jpg, vluads2.jpg)"
+ },
+ {
+  "name": "RCBC ATM",
+  "mall": "antipolo",
+  "cat": "services",
+  "floor": "",
+  "src": "gmaps-directory",
+  "ref": "RCBC ATM - Victory Mall Antipolo"
+ },
+ {
+  "name": "RCBC ATM",
+  "mall": "bulacan",
+  "cat": "services",
+  "floor": "2nd floor",
+  "src": "gmaps-directory",
+  "ref": "RCBC ATM - Victory Mall Sapang Palay"
+ },
+ {
+  "name": "Red Ribbon",
+  "mall": "baclaran",
+  "cat": "food",
+  "floor": "",
+  "src": "legacy",
+  "ref": "victoryfoodmarket.html (images/vfm3.jpg)"
+ },
+ {
+  "name": "RELX",
+  "mall": "pasay",
+  "cat": "services",
+  "floor": "",
+  "src": "gmaps-directory",
+  "ref": "RELX STORE - Victory Mall of Pasay"
+ },
+ {
+  "name": "Revlon",
+  "mall": "antipolo",
+  "cat": "beauty",
+  "floor": "",
+  "src": "gmaps-directory",
+  "ref": "Revlon"
+ },
+ {
+  "name": "RMG Perfume Collection",
+  "mall": "pasay",
+  "cat": "beauty",
+  "floor": "2nd floor",
+  "src": "gmaps-directory",
+  "ref": "RMG Perfume Collection libertad"
+ },
+ {
+  "name": "Roxas-Marfa Dental Clinic",
+  "mall": "tanauan",
+  "cat": "beauty",
+  "floor": "2nd floor",
+  "src": "gmaps-directory",
+  "ref": "Roxas-Marfa Dental Clinic"
+ },
+ {
+  "name": "RRJ",
+  "mall": "antipolo",
+  "cat": "fashion",
+  "floor": "",
+  "src": "gmaps-directory",
+  "ref": "RRJ"
+ },
+ {
+  "name": "Saif",
+  "mall": "antipolo",
+  "cat": "fashion",
+  "floor": "",
+  "src": "gmaps-directory",
+  "ref": "Saif"
+ },
+ {
+  "name": "Salveo Barley Grass",
+  "mall": "tanauan",
+  "cat": "beauty",
+  "floor": "",
+  "src": "gmaps-search",
+  "ref": "Salveo Barley Grass Tanauan"
+ },
+ {
+  "name": "San-Yang Home",
+  "mall": "antipolo",
+  "cat": "home",
+  "floor": "",
+  "src": "gmaps-directory",
+  "ref": "San-Yang Home Victory Antipolo"
+ },
+ {
+  "name": "Santino's",
+  "mall": "antipolo",
+  "cat": "food",
+  "floor": "",
+  "src": "gmaps-directory",
+  "ref": "Santino's",
+  "photo": "vpsslide013-2"
+ },
+ {
+  "name": "Save N Care Pharmacy",
+  "mall": "pasay",
+  "cat": "beauty",
+  "floor": "",
+  "src": "gmaps-directory",
+  "ref": "Save N Care Pharmacy"
+ },
+ {
+  "name": "Save-Able Enterprise",
+  "mall": "antipolo",
+  "cat": "tech",
+  "floor": "",
+  "src": "gmaps-directory",
+  "ref": "Save-Able Enterprise"
+ },
+ {
+  "name": "Savemart",
+  "mall": "guagua",
+  "cat": "grocery",
+  "floor": "Ground floor",
+  "src": "public",
+  "ref": "https://spot.eventx.io/events/b352a28c-d2be-4676-8fc1-b50404b6f6fb"
+ },
+ {
+  "name": "Savemore Market",
+  "mall": "tanauan",
+  "cat": "grocery",
+  "floor": "Ground floor",
+  "src": "gmaps-search",
+  "ref": "RDU Savemore Market Tanauan"
+ },
+ {
+  "name": "SGJ Fashion Boutique",
+  "mall": "pasay",
+  "cat": "fashion",
+  "floor": "",
+  "src": "gmaps-directory",
+  "ref": "Sgj fashion boutique"
+ },
+ {
+  "name": "Shawarma Shack",
+  "mall": "guagua",
+  "cat": "food",
+  "floor": "Ground floor",
+  "src": "gmaps-search",
+  "ref": "Shawarma Shack Guagua"
+ },
+ {
+  "name": "Shawarma Shack",
+  "mall": "pasay",
+  "cat": "food",
+  "floor": "",
+  "src": "gmaps-directory",
+  "ref": "Shawarma Shack- Victory Pasay Mall"
+ },
+ {
+  "name": "Silicon Valley",
+  "mall": "antipolo",
+  "cat": "tech",
+  "floor": "3rd floor",
+  "src": "gmaps-directory",
+  "ref": "Silicon Valley"
+ },
+ {
+  "name": "Silicon Valley",
+  "mall": "tanauan",
+  "cat": "tech",
+  "floor": "2nd floor",
+  "src": "gmaps-directory",
+  "ref": "Silicon Valley"
+ },
+ {
+  "name": "Siomai House",
+  "mall": "guagua",
+  "cat": "food",
+  "floor": "",
+  "src": "gmaps-search",
+  "ref": "Siomai House - Victory Mall Guagua"
+ },
+ {
+  "name": "Siomai House",
+  "mall": "tanauan",
+  "cat": "food",
+  "floor": "Ground floor",
+  "src": "gmaps-directory",
+  "ref": "Siomai House"
+ },
+ {
+  "name": "Siomai King",
+  "mall": "tanauan",
+  "cat": "food",
+  "floor": "2nd floor",
+  "src": "gmaps-directory",
+  "ref": "Siomai King"
+ },
+ {
+  "name": "Sisig Hooray",
+  "mall": "quiapo",
+  "cat": "food",
+  "floor": "",
+  "src": "legacy",
+  "ref": "victorylacsonunderpass.html (images/vluads1.jpg, vluads2.jpg)"
+ },
+ {
+  "name": "Skin Basics",
+  "mall": "pasay",
+  "cat": "beauty",
+  "floor": "",
+  "src": "gmaps-directory",
+  "ref": "Skin Basics"
+ },
+ {
+  "name": "Skintastic",
+  "mall": "antipolo",
+  "cat": "beauty",
+  "floor": "",
+  "src": "gmaps-directory",
+  "ref": "Skintastic"
+ },
+ {
+  "name": "Snack Attack",
+  "mall": "pasay",
+  "cat": "food",
+  "floor": "Ground floor",
+  "src": "gmaps-directory",
+  "ref": "Snack Attack Libertad"
+ },
+ {
+  "name": "Snowpy Ice Cream",
+  "mall": "pasay",
+  "cat": "food",
+  "floor": "",
+  "src": "gmaps-directory",
+  "ref": "Snowpy Ice Cream"
+ },
+ {
+  "name": "South Luzon Water",
+  "mall": "tanauan",
+  "cat": "services",
+  "floor": "3rd floor",
+  "src": "gmaps-directory",
+  "ref": "South Luzon Water"
+ },
+ {
+  "name": "Southstar Drug",
+  "mall": "lemery",
+  "cat": "beauty",
+  "floor": "",
+  "src": "gmaps-search",
+  "ref": "SOUTHSTAR DRUG VICTORY TOWN CENTER LEMERY BATANGAS"
+ },
+ {
+  "name": "Spencer",
+  "mall": "antipolo",
+  "cat": "fashion",
+  "floor": "",
+  "src": "gmaps-directory",
+  "ref": "Spencer"
+ },
+ {
+  "name": "Spice Up",
+  "mall": "antipolo",
+  "cat": "fashion",
+  "floor": "",
+  "src": "gmaps-directory",
+  "ref": "Spice Up"
+ },
+ {
+  "name": "Starbucks",
+  "mall": "antipolo",
+  "cat": "food",
+  "floor": "",
+  "src": "gmaps-directory",
+  "ref": "Starbucks Victory Park and Shop Antipolo",
+  "photo": "vpsslide17-1"
+ },
+ {
+  "name": "Subway",
+  "mall": "antipolo",
+  "cat": "food",
+  "floor": "2nd floor",
+  "src": "gmaps-directory",
+  "ref": "Subway ® - Victory Park and Shop"
+ },
+ {
+  "name": "Sulit Shop",
+  "mall": "antipolo",
+  "cat": "fashion",
+  "floor": "",
+  "src": "gmaps-directory",
+  "ref": "Sulit Shop"
+ },
+ {
+  "name": "Sun Rice Express",
+  "mall": "pasay",
+  "cat": "food",
+  "floor": "",
+  "src": "gmaps-directory",
+  "ref": "Sun Rice Express"
+ },
+ {
+  "name": "Superfix",
+  "mall": "antipolo",
+  "cat": "services",
+  "floor": "",
+  "src": "gmaps-directory",
+  "ref": "Superfix"
+ },
+ {
+  "name": "Taco Del Rey",
+  "mall": "tanauan",
+  "cat": "food",
+  "floor": "2nd floor",
+  "src": "gmaps-search",
+  "ref": "Taco Del Rey - Victory Mall Tanauan"
+ },
+ {
+  "name": "Tambunting Pawnshop",
+  "mall": "lemery",
+  "cat": "services",
+  "floor": "",
+  "src": "legacy",
+  "ref": "victorytowncenterlemery.html, whatsnewvtcl.html"
+ },
+ {
+  "name": "Tasty Food Stop",
+  "mall": "baclaran",
+  "cat": "food",
+  "floor": "Lower ground floor",
+  "src": "gmaps-search",
+  "ref": "Tasty Food Stop"
+ },
+ {
+  "name": "Terrones Dental Clinic",
+  "mall": "tanauan",
+  "cat": "beauty",
+  "floor": "2nd floor",
+  "src": "gmaps-directory",
+  "ref": "Terrones Dental Clinic"
+ },
+ {
+  "name": "The Generics Pharmacy",
+  "mall": "baclaran",
+  "cat": "beauty",
+  "floor": "",
+  "src": "legacy",
+  "ref": "victoryfoodmarket.html (images/vfm3.jpg)"
+ },
+ {
+  "name": "The Hungry Pita",
+  "mall": "pasay",
+  "cat": "food",
+  "floor": "",
+  "src": "gmaps-directory",
+  "ref": "The Hungry Pita - Victory Pasay Mall"
+ },
+ {
+  "name": "The Look Your Fashion Boutique",
+  "mall": "antipolo",
+  "cat": "fashion",
+  "floor": "",
+  "src": "gmaps-directory",
+  "ref": "The Look Your Fashion Boutique"
+ },
+ {
+  "name": "The Loop Corner",
+  "mall": "antipolo",
+  "cat": "tech",
+  "floor": "Ground floor",
+  "src": "gmaps-directory",
+  "ref": "The Loop Corner - Victory Park & Shop Antipolo"
+ },
+ {
+  "name": "Tita Caluma",
+  "mall": "antipolo",
+  "cat": "food",
+  "floor": "",
+  "src": "gmaps-directory",
+  "ref": "Tita Caluma"
+ },
+ {
+  "name": "Tita Mhaydz Tailoring & Dress Shop",
+  "mall": "tanauan",
+  "cat": "services",
+  "floor": "2nd floor",
+  "src": "gmaps-directory",
+  "ref": "Tita Mhaydz Tailoring & Dress Shop"
+ },
+ {
+  "name": "Tokyo Tempura",
+  "mall": "guagua",
+  "cat": "food",
+  "floor": "",
+  "src": "gmaps-search",
+  "ref": "Tokyo Tempura- Victory Mall Guagua"
+ },
+ {
+  "name": "Tokyo Tokyo",
+  "mall": "pasay",
+  "cat": "food",
+  "floor": "Ground floor",
+  "src": "gmaps-directory",
+  "ref": "Tokyo Tokyo Philippines"
+ },
+ {
+  "name": "Tokyo Tokyo",
+  "mall": "tanauan",
+  "cat": "food",
+  "floor": "Ground floor",
+  "src": "gmaps-directory",
+  "ref": "Tokyo Tokyo Tanauan"
+ },
+ {
+  "name": "Travel Pass",
+  "mall": "baclaran",
+  "cat": "services",
+  "floor": "",
+  "src": "legacy",
+  "ref": "victoryfoodmarket.html (images/vfm3.jpg)"
+ },
+ {
+  "name": "Tuna Republik",
+  "mall": "antipolo",
+  "cat": "food",
+  "floor": "",
+  "src": "gmaps-directory",
+  "ref": "Tuna Republik-Victory Mall Antipolo"
+ },
+ {
+  "name": "Uncle Cheffy Express",
+  "mall": "baclaran",
+  "cat": "food",
+  "floor": "",
+  "src": "legacy",
+  "ref": "victoryfoodmarket.html (images/vfm3.jpg)"
+ },
+ {
+  "name": "Unisilver Time",
+  "mall": "antipolo",
+  "cat": "fashion",
+  "floor": "2nd floor",
+  "src": "gmaps-directory",
+  "ref": "Unisilver Time - Victory Park and Shop"
+ },
+ {
+  "name": "VapersZone",
+  "mall": "pasay",
+  "cat": "services",
+  "floor": "2nd floor",
+  "src": "gmaps-directory",
+  "ref": "VapersZone"
+ },
+ {
+  "name": "Vibes Massage",
+  "mall": "antipolo",
+  "cat": "beauty",
+  "floor": "",
+  "src": "gmaps-directory",
+  "ref": "Vibes Massage"
+ },
+ {
+  "name": "Vibes Massage",
+  "mall": "pasay",
+  "cat": "beauty",
+  "floor": "",
+  "src": "gmaps-directory",
+  "ref": "바이브스 맹인 마사지"
+ },
+ {
+  "name": "Vibes Massage",
+  "mall": "tanauan",
+  "cat": "beauty",
+  "floor": "2nd floor",
+  "src": "gmaps-directory",
+  "ref": "Vibes Massage"
+ },
+ {
+  "name": "Victory Hope Bingo",
+  "mall": "bulacan",
+  "cat": "fun",
+  "floor": "Basement",
+  "src": "gmaps-directory",
+  "ref": "Victory Hope Bingo"
+ },
+ {
+  "name": "Victory Pasalubong Center",
+  "mall": "antipolo",
+  "cat": "food",
+  "floor": "",
+  "src": "gmaps-directory",
+  "ref": "Victory Pasalubong Center"
+ },
+ {
+  "name": "Victory Tanauan (church)",
+  "mall": "tanauan",
+  "cat": "services",
+  "floor": "4th floor",
+  "src": "gmaps-directory",
+  "ref": "Victory Tanauan"
+ },
+ {
+  "name": "VinceSea",
+  "mall": "tanauan",
+  "cat": "food",
+  "floor": "",
+  "src": "gmaps-search",
+  "ref": "VinceSea"
+ },
+ {
+  "name": "Watsons",
+  "mall": "guagua",
+  "cat": "beauty",
+  "floor": "Ground floor",
+  "src": "gmaps-search",
+  "ref": "WATSONS SMCO GUAGUA 2"
+ },
+ {
+  "name": "Watsons",
+  "mall": "tanauan",
+  "cat": "beauty",
+  "floor": "",
+  "src": "gmaps-directory",
+  "ref": "WATSONS VICTORY MALL TANAUAN"
+ },
+ {
+  "name": "West Arabian Shawarma",
+  "mall": "antipolo",
+  "cat": "food",
+  "floor": "",
+  "src": "gmaps-directory",
+  "ref": "West Arabian Shawarma Victory Park & Shop"
+ },
+ {
+  "name": "Whipped Soft Serve Ice Cream",
+  "mall": "tanauan",
+  "cat": "food",
+  "floor": "",
+  "src": "gmaps-directory",
+  "ref": "Whipped Soft Serve Ice Cream - Victory Mall Tanauan"
+ },
+ {
+  "name": "WIKO Mobile Kiosk",
+  "mall": "tanauan",
+  "cat": "tech",
+  "floor": "",
+  "src": "gmaps-directory",
+  "ref": "WIKO Mobile Kiosk at Victory Mall Tanauan"
+ },
+ {
+  "name": "Wings of the Hatches",
+  "mall": "antipolo",
+  "cat": "services",
+  "floor": "",
+  "src": "gmaps-directory",
+  "ref": "Wings Of The Hatches"
+ },
+ {
+  "name": "Wins Dress Shop",
+  "mall": "pasay",
+  "cat": "fashion",
+  "floor": "2nd floor",
+  "src": "gmaps-directory",
+  "ref": "Wins Dress Shop"
+ },
+ {
+  "name": "Xtensions",
+  "mall": "baclaran",
+  "cat": "beauty",
+  "floor": "",
+  "src": "legacy",
+  "ref": "victoryfoodmarket.html (images/vfm3.jpg)"
+ },
+ {
+  "name": "Yassy's Restaurant",
+  "mall": "bulacan",
+  "cat": "food",
+  "floor": "",
+  "src": "gmaps-directory",
+  "ref": "YASSY'S Restaurant"
+ }
+]
