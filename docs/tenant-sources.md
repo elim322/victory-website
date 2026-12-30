@@ -12,10 +12,8 @@ Google Maps was read on 30 December 2026. "Reference" is the name on Google Maps
 | Victory Lacson Underpass, Quiapo | 0 | 5 | 0 | 10 | 0 | 15 |
 | Victory Food Market, Baclaran | 0 | 2 | 0 | 20 | 0 | 22 |
 | Victory Town Center Lemery, Lemery | 0 | 1 | 0 | 6 | 0 | 7 |
-| Victory Uptown Market, Tarlac | 0 | 0 | 0 | 0 | 0 | 0 |
 
 - **Lemery, Quiapo and Baclaran**: Google Maps confirms only a few stores, so the old site's lists were kept. Rows marked "Old site, not confirmed" need checking.
-- **Tarlac**: no source names any tenant, so the page lists none.
 - **Left out because Google Maps marks them closed**: Yokocho and JT's Manukan (Baclaran); Happy Kopi, KKOPI.Tea and Crazy Cups (Quiapo).
 
 ## Victory Park & Shop, Antipolo

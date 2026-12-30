@@ -1,12 +1,12 @@
 // Every .html URL on the previous site, mapped to its new page.
 // scripts/build-redirects.mjs writes vercel.json and public/_redirects from this list.
-const vcm = '/malls/';
+const closed = '/malls/';
 
 export const redirects = [
   ['/index.html', '/'],
   ['/aboutus.html', '/about/'],
   ['/contactus.html', '/contact/'],
-  ['/contactusls.html', '/leasing/inquiry/'],
+  ['/contactusls.html', '/leasing/'],
   ['/contactusrf.html', '/leasing/#spaces'],
   ['/contactusvpmrf.html', '/leasing/#spaces'],
   ['/contactusvpsrf.html', '/leasing/#spaces'],
@@ -35,21 +35,21 @@ export const redirects = [
   ['/victorymall&markettanauan.html', '/malls/tanauan/'],
   ['/victorylacsonunderpass.html', '/malls/quiapo/'],
   ['/victoryfoodmarket.html', '/malls/baclaran/'],
-  ['/victoryuptownmarkettarlac.html', '/malls/tarlac/'],
 
-  // Victory Central Mall (Caloocan) is closed: all of its pages go to the malls list.
-  ['/victorycentralmallcaloocan.html', vcm],
-  ['/vcmfeatures.html', vcm],
-  ['/contactusvcmrf.html', vcm],
-  ['/leasingvcm.html', vcm],
-  ['/gettingtherevcm.html', vcm],
-  ['/whatsnewvcm.html', vcm],
-  ['/eventsvcm.html', vcm],
-  ['/eventsvcm1.html', vcm],
-  ['/events2.html', vcm],
-  ['/storedirectoryvcm.html', vcm],
-  ...[...'ABCDEFGHIJKLMNPRSTUVWXYZ'].map((l) => [`/storedirectoryvcm${l}.html`, vcm]),
-  ['/images/storedirectoryvcmH.html', vcm],
+  // Closed malls go to the malls list: Victory Uptown Market (Tarlac), then Victory Central Mall (Caloocan).
+  ['/victoryuptownmarkettarlac.html', closed],
+  ['/victorycentralmallcaloocan.html', closed],
+  ['/vcmfeatures.html', closed],
+  ['/contactusvcmrf.html', closed],
+  ['/leasingvcm.html', closed],
+  ['/gettingtherevcm.html', closed],
+  ['/whatsnewvcm.html', closed],
+  ['/eventsvcm.html', closed],
+  ['/eventsvcm1.html', closed],
+  ['/events2.html', closed],
+  ['/storedirectoryvcm.html', closed],
+  ...[...'ABCDEFGHIJKLMNPRSTUVWXYZ'].map((l) => [`/storedirectoryvcm${l}.html`, closed]),
+  ['/images/storedirectoryvcmH.html', closed],
 
   // Demo page that shipped with a vendored jQuery UI copy.
   ['/jss/jquery-ui-1.11.0.custom/index.html', '/'],

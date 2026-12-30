@@ -2,7 +2,7 @@
 /index.html / 301
 /aboutus.html /about/ 301
 /contactus.html /contact/ 301
-/contactusls.html /leasing/inquiry/ 301
+/contactusls.html /leasing/ 301
 /contactusrf.html /leasing/#spaces 301
 /contactusvpmrf.html /leasing/#spaces 301
 /contactusvpsrf.html /leasing/#spaces 301
@@ -31,7 +31,7 @@
 /victorymall&markettanauan.html /malls/tanauan/ 301
 /victorylacsonunderpass.html /malls/quiapo/ 301
 /victoryfoodmarket.html /malls/baclaran/ 301
-/victoryuptownmarkettarlac.html /malls/tarlac/ 301
+/victoryuptownmarkettarlac.html /malls/ 301
 /victorycentralmallcaloocan.html /malls/ 301
 /vcmfeatures.html /malls/ 301
 /contactusvcmrf.html /malls/ 301

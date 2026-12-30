@@ -1,25 +1,25 @@
 ---
 import Base from '../../layouts/Base.astro';
-import Img from '../../components/Img.astro';
+import MallPhoto from '../../components/MallPhoto.astro';
 import Status from '../../components/Status.astro';
 import { malls } from '../../data/malls.js';
 import { storesIn } from '../../data/directory.js';
 ---
-<Base title="Malls" description="Addresses, hours and phone numbers for all nine Victory malls and markets.">
+<Base title="Malls" description="Addresses, hours and phone numbers for all eight Victory malls and markets.">
   <header class="wrap page-head">
     <h1>Our malls</h1>
-    <p>Nine malls and markets in Metro Manila, Rizal, Bulacan, Pampanga, Tarlac and Batangas.</p>
+    <p>Eight malls and markets in Metro Manila, Rizal, Bulacan, Pampanga and Batangas.</p>
   </header>
   <ul class="wrap mall-list">
     {malls.map((m) => (
       <li>
-        <a class="mall-list-img" href={`/malls/${m.id}/`} tabindex="-1" aria-hidden="true"><Img id={m.images[0]} alt="" sizes="(min-width: 900px) 40vw, 100vw" /></a>
+        <a class="mall-list-img" href={`/malls/${m.id}/`} tabindex="-1" aria-hidden="true"><MallPhoto mall={m} decorative sizes="(min-width: 900px) 40vw, 100vw" /></a>
         <div>
           <h2><a href={`/malls/${m.id}/`}>{m.name}</a></h2>
           <p class="region">{m.address}</p>
           <p><Status mall={m} /></p>
           <p class="mall-links">
-            {storesIn(m.id).length > 0 && <a href={`/directory/?mall=${m.id}`}>{storesIn(m.id).length} stores</a>}
+            <a href={`/directory/?mall=${m.id}`}>{storesIn(m.id).length} stores</a>
             <a href={m.maps}>Directions</a>
           </p>
         </div>

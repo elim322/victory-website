@@ -81,7 +81,7 @@ main { padding-bottom: var(--gap); }
 
 .hours-strip { background: var(--ink); color: #fff; padding: 36px 0 40px; }
 .hours-strip h2 { font-size: 1.6rem; margin-bottom: 20px; }
-.hours-strip ul { display: grid; grid-template-columns: repeat(auto-fit, minmax(230px, 1fr)); gap: 0 32px; }
+.hours-strip ul { display: grid; grid-template-columns: repeat(4, 1fr); gap: 0 32px; }
 .hours-strip li { border-top: 1px solid #444; }
 .hours-strip a { display: block; padding: 14px 0; text-decoration: none; }
 .hours-strip a:hover strong { text-decoration: underline; }
@@ -93,12 +93,28 @@ main { padding-bottom: var(--gap); }
 .hours-strip .is-open .status-now { color: #6fdc9b; }
 .hours-strip .is-closed .status-now { color: #ff9c9c; }
 
-.feature { display: grid; grid-template-columns: 1.65fr 1fr; gap: clamp(28px, 5vw, 80px); align-items: center; padding-top: var(--gap); }
+.feature { display: grid; grid-template-columns: 1.65fr 1fr; gap: 20px clamp(28px, 5vw, 80px); padding-top: var(--gap); }
+.feature-img { grid-row: 1 / 3; }
 .feature-img img { width: 100%; aspect-ratio: 3 / 2; object-fit: cover; }
-.feature-text p { margin-top: 20px; }
+.feature-title { align-self: end; }
+.feature.plain { grid-template-columns: 1fr 1fr; }
+.feature.plain .feature-title { align-self: start; font-size: clamp(2.4rem, 5vw, 4.2rem); }
+.feature-text p + p { margin-top: 20px; }
+.plain .feature-text p:first-child { font-size: clamp(1.3rem, 2vw, 1.65rem); line-height: 1.4; }
+
+/* Stands in for a mall photo: the red disc from the logo and the place name. */
+.no-photo { position: relative; display: flex; align-items: end; width: 100%; aspect-ratio: 3 / 2; overflow: hidden; container-type: inline-size; background: var(--ink); color: #fff; }
+.no-photo::before { content: ''; position: absolute; top: -18%; right: -10%; width: 62%; aspect-ratio: 1; border-radius: 50%; background: var(--red); }
+.no-photo span { position: relative; padding: 0 7cqi 5.5cqi; font: 500 17cqi/1 var(--head); letter-spacing: -0.03em; }
+.mall-tile .no-photo { aspect-ratio: 4 / 3; }
+.mall-hero.wide.bare { min-height: min(50vh, 440px); }
+.mall-hero.bare::after { content: none; }
+.mall-hero > .no-photo { position: absolute; inset: 0; aspect-ratio: auto; }
+.mall-hero > .no-photo::before { top: -20%; right: -3%; width: auto; height: 100%; }
+
 .section-head { display: flex; flex-wrap: wrap; justify-content: space-between; align-items: end; gap: 12px 32px; margin-bottom: 32px; }
 .section > h2 { margin-bottom: 28px; }
-.mall-grid { display: grid; grid-template-columns: repeat(3, 1fr); gap: 40px 24px; }
+.mall-grid { display: grid; grid-template-columns: repeat(4, 1fr); gap: 40px 24px; }
 .mall-tile { display: block; text-decoration: none; }
 .mall-tile img { width: 100%; aspect-ratio: 4 / 3; object-fit: cover; }
 .mall-tile h3 { margin-top: 16px; }
@@ -144,7 +160,7 @@ main { padding-bottom: var(--gap); }
 .mall-hero.wide .mall-hero-text { position: relative; z-index: 1; align-self: end; color: #fff; padding-block: 64px 44px; }
 .mall-hero-text p { margin-top: 10px; font-size: 1.2rem; }
 .mall-hero:not(.wide) { display: grid; grid-template-columns: 1fr minmax(0, 58%); align-items: center; background: var(--pale); }
-.mall-hero:not(.wide) > img { order: 2; width: 100%; aspect-ratio: 16 / 10; object-fit: cover; }
+.mall-hero:not(.wide) > img { order: 2; width: 100%; }
 .mall-hero:not(.wide) .mall-hero-text { width: auto; margin: 0; padding: 40px clamp(20px, 4vw, 56px) 40px max(clamp(20px, 4vw, 56px), calc((100vw - 1360px) / 2)); }
 .mall-hero:not(.wide) h1 { font-size: clamp(2.4rem, 4.4vw, 4rem); }
 
@@ -227,22 +243,6 @@ dt { font-weight: 600; }
 .spaces { display: grid; grid-template-columns: 1fr 1fr; gap: 32px 24px; }
 .spaces h3 { margin: 16px 0 4px; }
 
-.inquiry fieldset { padding: 36px 0; border-top: 1px solid var(--line); }
-.inquiry legend { float: left; width: 100%; margin-bottom: 24px; font: 500 1.8rem/1.2 var(--head); }
-.inquiry legend + * { clear: both; }
-.fields { display: grid; grid-template-columns: 1fr 1fr; gap: 22px 24px; align-items: start; }
-.fields + .fields { margin-top: 22px; }
-.req { margin-left: 8px; font-weight: 400; color: var(--muted); }
-.hint, .error { display: block; margin-top: 4px; font-size: .95rem; color: var(--muted); }
-.error { color: var(--red); font-weight: 600; }
-.error:empty { display: none; }
-.field input[aria-invalid] { border: 2px solid var(--red); }
-.radios { display: flex; flex-wrap: wrap; gap: 8px 28px; margin-bottom: 26px; }
-.radios .label { width: 100%; font-weight: 600; }
-.radios label, .checks label { display: flex; align-items: center; gap: 10px; min-height: 44px; }
-.radios input, .checks input { width: 20px; height: 20px; margin: 0; accent-color: var(--red); }
-.checks { display: grid; grid-template-columns: 1fr 1fr; gap: 4px 24px; }
-
 .about section { display: grid; grid-template-columns: 1fr 2fr; gap: 20px clamp(32px, 6vw, 96px); padding: clamp(44px, 5vw, 76px) 0; border-bottom: 1px solid var(--line); }
 .about section p + p { margin-top: 18px; }
 .about h2 { font-size: clamp(1.8rem, 2.6vw, 2.4rem); }
@@ -287,7 +287,9 @@ dt { font-weight: 600; }
   .panel-list strong { font-size: 1.1rem; }
 }
 @media (max-width: 860px) {
-  .feature, .split, .mall-info, .trip, .past, .spaces, .about section, .mall-hero:not(.wide) { grid-template-columns: minmax(0, 1fr); }
+  .feature, .feature.plain, .split, .mall-info, .trip, .past, .spaces, .about section, .mall-hero:not(.wide) { grid-template-columns: minmax(0, 1fr); }
+  .feature-img { grid-row: auto; }
+  .hours-strip ul { grid-template-columns: 1fr 1fr; }
   .mall-hero:not(.wide) > img { order: 0; }
   .mall-hero:not(.wide) .mall-hero-text { padding: 28px clamp(20px, 4vw, 56px); }
   .mall-grid, .mall-list { grid-template-columns: 1fr 1fr; }
@@ -299,7 +301,9 @@ dt { font-weight: 600; }
 @media (max-width: 600px) {
   .hero { min-height: 76svh; }
   .mall-hero.wide { min-height: 56svh; }
-  .mall-grid, .mall-list, .gallery-2, .fields, .checks, .spot-grid, .contacts { grid-template-columns: minmax(0, 1fr); }
+  .mall-hero.wide.bare { min-height: 38svh; }
+  .mall-hero > .no-photo::before { top: -14%; right: -14%; height: 62%; }
+  .mall-grid, .mall-list, .gallery-2, .spot-grid, .contacts { grid-template-columns: minmax(0, 1fr); }
   .gallery-1 img { aspect-ratio: 3 / 2; }
   .hours-strip ul { grid-template-columns: 1fr; }
   .hours-strip a { display: flex; justify-content: space-between; gap: 16px; }
@@ -319,4 +323,3 @@ dt { font-weight: 600; }
   html { scroll-behavior: auto; }
   .btn { transition: none; }
 }
-.mall-hero > img.whole { aspect-ratio: auto; }

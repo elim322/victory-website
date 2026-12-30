@@ -1,23 +1,24 @@
 ---
 import Base from '../layouts/Base.astro';
 import Img from '../components/Img.astro';
+import MallPhoto from '../components/MallPhoto.astro';
+import GuaguaFeature from '../components/GuaguaFeature.astro';
 import Status from '../components/Status.astro';
 import { malls, mallById } from '../data/malls.js';
 import { stores } from '../data/directory.js';
 
-const guagua = mallById.guagua;
 const rail = [
   ['Starbucks', 'antipolo'], ['Mart One Department Store', 'pasay'], ['National Book Store', 'antipolo'], ['Goldilocks', 'bulacan'],
   ['BNY The Hip Shop', 'antipolo'], ['Greenwich', 'pasay'], ['Japan Home Centre', 'antipolo'], ['Expressions', 'pasay'],
   ["Razon's of Guagua", 'antipolo'], ['Generika Drugstore', 'bulacan'], ['Bizaare', 'antipolo'], ['HBC', 'pasay'],
 ].map(([name, mall]) => ({ name, mall, photo: stores.find((s) => s.name === name).places.find((p) => p.mall === mall).photo }));
 ---
-<Base description="Nine Victory malls and markets across Luzon. See hours, search stores and get directions.">
+<Base description="Eight Victory malls and markets across Luzon. See hours, search stores and get directions.">
   <section class="hero">
     <Img id="antipolo-1" eager sizes="100vw" />
     <div class="wrap hero-text">
       <h1>Find your nearest Victory mall</h1>
-      <p>Nine malls and markets, from Quiapo and Pasay to Pampanga and Batangas.</p>
+      <p>Eight malls and markets, from Quiapo and Pasay to Pampanga and Batangas.</p>
       <p class="actions"><a class="btn" href="/malls/">See all malls</a><a class="btn btn-light" href="/directory/">Search stores</a></p>
     </div>
   </section>
@@ -31,23 +32,16 @@ const rail = [
     </div>
   </section>
 
-  <section class="wrap feature">
-    <div class="feature-img"><Img id="guagua-1" sizes="(min-width: 900px) 62vw, 100vw" /></div>
-    <div class="feature-text">
-      <h2>Victory Mall Guagua is open</h2>
-      <p>{guagua.lead}</p>
-      <p><a class="link" href="/malls/guagua/">Visit the Guagua page</a></p>
-    </div>
-  </section>
+  <GuaguaFeature><p>{mallById.guagua.lead}</p></GuaguaFeature>
 
   <section class="wrap section">
     <div class="section-head"><h2>Our malls</h2><a class="link" href="/malls/">Hours and locations</a></div>
     <ul class="mall-grid">
-      {['pasay', 'bulacan', 'antipolo', 'tanauan', 'quiapo', 'lemery'].map((id) => (
-        <li><a class="mall-tile" href={`/malls/${id}/`}>
-          <Img id={`${id}-1`} alt="" sizes="(min-width: 900px) 33vw, 100vw" />
-          <h3>{mallById[id].name}</h3>
-          <p>{mallById[id].region}</p>
+      {malls.map((m) => (
+        <li><a class="mall-tile" href={`/malls/${m.id}/`}>
+          <MallPhoto mall={m} decorative sizes="(min-width: 860px) 25vw, (min-width: 600px) 50vw, 100vw" />
+          <h3>{m.name}</h3>
+          <p>{m.region}</p>
         </a></li>
       ))}
     </ul>
@@ -76,14 +70,14 @@ const rail = [
       <h2>Plan your visit</h2>
       <ul class="plan">
         <li><a href="/getting-there/">Directions and parking<span>Train stations, bus terminals, jeepney routes and parking rates</span></a></li>
-        <li><a href="/malls/">Hours and locations<span>All nine malls and markets</span></a></li>
+        <li><a href="/malls/">Hours and locations<span>All eight malls and markets</span></a></li>
         <li><a href="/whats-new/">What’s new<span>Store openings and events</span></a></li>
         <li><a href="/contact/">Contact a mall<span>Phone numbers and addresses</span></a></li>
       </ul>
     </div>
     <div class="lease-card">
       <h2>Open a shop with us</h2>
-      <p>From a tiangge stall to an anchor store. Send your letter of intent, or fill in the inquiry form.</p>
+      <p>From a tiangge stall to an anchor store. Email our leasing office your letter of intent and application form.</p>
       <p><a class="btn btn-light" href="/leasing/">Leasing</a></p>
     </div>
   </section>

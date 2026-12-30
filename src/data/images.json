@@ -175,61 +175,6 @@
    "date": "2013-05-01",
    "mod": "Resized"
   },
-  "lemery-1": {
-   "src": "/img/malls/lemery-1",
-   "widths": [
-    640,
-    1280,
-    1920,
-    2028
-   ],
-   "w": 2028,
-   "h": 1462,
-   "alt": "Victory Town Center in Lemery, Batangas, from the street",
-   "source": "https://www.google.com/maps/@13.8803679,120.9171019,3a,75y,90t/data=!3m8!1e2!3m6!1sCIHM0ogKEICAgIC4ncXE5AE!2e10!3e12!6shttps:%2F%2Flh3.googleusercontent.com%2Fgrass-cs%2FAL4_8Wj9GXo2V__oyg7fMoLae-2BgUJAJHPhJjD4o_sDMj24nWhCO3oXzT1CNvPhwCyLM6MPiFnvkkL4AjOw2TMfLo2A_utXFupSe30asxCOZTqb8zqSpUDF-pEPuZRg-jNSC51BH9zX%3Dw152-h86-k-no!7i4864!8i2736",
-   "listing": "https://www.google.com/maps/place/Victory+Town+Center+Lemery",
-   "author": "Jethro Mercado",
-   "license": "© the photographer, all rights reserved. Shown on the Google Maps listing.",
-   "origin": "gmaps",
-   "date": "Oct 2017",
-   "mod": "Cropped at the right edge, brightened slightly, resized"
-  },
-  "guagua-1": {
-   "src": "/img/malls/guagua-1",
-   "widths": [
-    640,
-    1280,
-    1920,
-    2560
-   ],
-   "w": 2560,
-   "h": 1178,
-   "alt": "OPQ store inside Victory Mall Guagua",
-   "source": "https://www.google.com/maps/@14.9622211,120.6324296,3a,75y,90t/data=!3m8!1e2!3m6!1sCIABIhBOy4iLgKRhbfjLA8O7ot3x!2e10!3e12!6shttps:%2F%2Flh3.googleusercontent.com%2Fgrass-cs%2FAL4_8WiUO_HS42ZtjMI0oVTrcqCdhlQxc7AC3rCc-q743vJ_LyAWhCXAGn3RzoOs3LLDUOtsQ9p8VOG-pozuZuOEYBrNpEWewTpDyUhy04ZSDQxuNWq6nBnkc-EngPPEJupqm-Z9WDFHapm75Nj3%3Dw186-h86-k-no!7i4096!8i1884",
-   "listing": "https://www.google.com/maps/place/Victory+Mall+Guagua",
-   "author": "ytser 22",
-   "license": "© the photographer, all rights reserved. Shown on the Google Maps listing.",
-   "origin": "gmaps",
-   "date": "Dec 2026",
-   "mod": "Resized"
-  },
-  "tanauan-1": {
-   "src": "/img/malls/tanauan-1",
-   "widths": [
-    640,
-    768
-   ],
-   "w": 768,
-   "h": 900,
-   "alt": "Victory Mall & Market building and sign in Tanauan City",
-   "source": "https://www.google.com/maps/@14.0829199,121.1466342,3a,75y,90t/data=!3m8!1e2!3m6!1sCIABIhBgzRGllfhG3QhLPYRSqUqA!2e10!3e12!6shttps:%2F%2Flh3.googleusercontent.com%2Fgrass-cs%2FAL4_8Whql6IpLBK1q663L-Ct0qz7d43Lox40y0_gJpmfHCOvvqvtyaGm8N3moZfEkJuQn2dvH_dPailioiyWFARMYnh5VjZ7eoLJlrwhsp1UKtVkJOv7UiKWvu5nNMGzxipTL51aGUT2WQ92Lj8%3Dw86-h152-k-no!7i768!8i1364",
-   "listing": "https://www.google.com/maps/place/Victory+Mall+and+Market+Tanauan",
-   "author": "Carlo Balbarada",
-   "license": "© the photographer, all rights reserved. Shown on the Google Maps listing.",
-   "origin": "gmaps",
-   "date": "Oct 2026",
-   "mod": "Cropped, resized"
-  },
   "baclaran-1": {
    "src": "/img/malls/baclaran-1",
    "widths": [
@@ -240,21 +185,6 @@
    "h": 333,
    "alt": "Victory Food Market building on Redemptorist Road, Baclaran",
    "source": "https://github.com/elim322/victory-website/blob/main/images/vfm.jpg",
-   "author": "Victory Malls",
-   "license": "Victory Malls' own image, from its previous website",
-   "origin": "victory",
-   "mod": "Red border cropped off"
-  },
-  "tarlac-1": {
-   "src": "/img/malls/tarlac-1",
-   "widths": [
-    640,
-    886
-   ],
-   "w": 886,
-   "h": 378,
-   "alt": "Victory Uptown Market frontage in Tarlac City",
-   "source": "https://github.com/elim322/victory-website/blob/main/images/vum1.jpg",
    "author": "Victory Malls",
    "license": "Victory Malls' own image, from its previous website",
    "origin": "victory",

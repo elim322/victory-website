@@ -21,7 +21,7 @@
     },
     {
       "source": "/contactusls\\.html",
-      "destination": "/leasing/inquiry/",
+      "destination": "/leasing/",
       "statusCode": 301
     },
     {
@@ -166,7 +166,7 @@
     },
     {
       "source": "/victoryuptownmarkettarlac\\.html",
-      "destination": "/malls/tarlac/",
+      "destination": "/malls/",
       "statusCode": 301
     },
     {

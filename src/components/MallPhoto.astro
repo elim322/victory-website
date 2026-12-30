@@ -1,0 +1,10 @@
+---
+import Img from './Img.astro';
+import { photoOf } from '../data/photos.js';
+const { mall, sizes, eager = false, decorative = false, label = true } = Astro.props;
+const photo = photoOf(mall.id);
+const alt = decorative ? '' : `${mall.name}, ${mall.short}`;
+---
+{mall.images[0] ? <Img id={mall.images[0]} alt={decorative ? '' : undefined} sizes={sizes} eager={eager} />
+  : photo ? <img src={photo} width="2400" height="1600" alt={alt} loading={eager ? 'eager' : 'lazy'} fetchpriority={eager ? 'high' : undefined} />
+  : <div class="no-photo" aria-hidden="true">{label && <span>{mall.short}</span>}</div>}

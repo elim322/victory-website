@@ -3,16 +3,13 @@ import Base from '../layouts/Base.astro';
 import images from '../data/images.json';
 const rows = Object.values(images.malls);
 const cc = rows.filter((r) => r.origin === 'commons');
-const gm = rows.filter((r) => r.origin === 'gmaps');
 ---
 <Base title="Photo credits" description="Sources and licenses for the photos on this site.">
-  <header class="wrap page-head narrow"><h1>Photo credits</h1><p>Every photo of a building shows the Victory mall it is labelled with. Photos were resized, and some were cropped as noted.</p></header>
+  <header class="wrap page-head narrow"><h1>Photo credits</h1><p>Every photo of a building shows the Victory mall it is labelled with. Photos were resized.</p></header>
   <div class="wrap narrow credits">
     <h2>Wikimedia Commons</h2>
     <ul>{cc.map((r) => <li><a href={r.source}>{r.title}</a> by {r.author}, {r.licenseUrl ? <a href={r.licenseUrl}>{r.license}</a> : r.license}. {r.mod}.</li>)}</ul>
-    <h2>Google Maps listings</h2>
-    <ul>{gm.map((r) => <li>{r.alt}, photo by {r.author} on the <a href={r.listing}>Google Maps listing</a>, {r.date}. © {r.author}. {r.mod}.</li>)}</ul>
     <h2>Victory Malls</h2>
-    <p>Storefront, community work, event, leasing, Baclaran and Tarlac photos come from the previous Victory Malls website.</p>
+    <p>Storefront, community work, event, leasing and Baclaran photos come from the previous Victory Malls website.</p>
   </div>
 </Base>

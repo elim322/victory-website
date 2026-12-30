@@ -25,6 +25,22 @@ Build command `npm run build`, output folder `dist`. On Cloudflare Pages, redire
 
 A store in more than one mall has one entry per mall, spelled the same way each time.
 
+## Adding the Guagua, Lemery and Tanauan photos
+
+These three malls have no photo yet, so the site shows a black and red panel with the place name. To replace a panel, add a photo at exactly this path and rebuild:
+
+| Mall | File |
+|---|---|
+| Victory Mall Guagua | `public/img/malls/guagua.jpg` |
+| Victory Town Center Lemery | `public/img/malls/lemery.jpg` |
+| Victory Mall & Market, Tanauan | `public/img/malls/tanauan.jpg` |
+
+- **Size:** 2400 × 1600 pixels, landscape. The smallest that stays sharp is 1920 × 1280.
+- **Format:** JPG, under 600 KB. The name must be lowercase and end in `.jpg`, not `.jpeg` or `.JPG`.
+- **Framing:** keep the building and its sign near the middle. The edges are cropped differently on cards, phones and the wide page header, and the mall name sits over the bottom left of that header.
+
+Nothing else needs editing. One file updates the home page, the malls list and the mall's own page; the Guagua photo also appears on What's new. To go back to the panel, delete the file.
+
 ## Tests
 
 The browser tests use Playwright. Run `npx playwright install chromium` once, or set `CHROME_PATH` to an installed Chrome.

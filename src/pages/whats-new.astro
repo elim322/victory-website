@@ -1,19 +1,14 @@
 ---
 import Base from '../layouts/Base.astro';
-import Img from '../components/Img.astro';
+import GuaguaFeature from '../components/GuaguaFeature.astro';
 import images from '../data/images.json';
 ---
 <Base title="What’s new" description="Store openings, featured shops and events at Victory malls.">
   <header class="wrap page-head"><h1>What’s new</h1></header>
 
-  <article class="wrap feature">
-    <div class="feature-img"><Img id="guagua-1" eager sizes="(min-width: 900px) 62vw, 100vw" /></div>
-    <div class="feature-text">
-      <h2>Victory Mall Guagua is open</h2>
-      <p>Pampanga’s first Victory mall has four air-conditioned storeys, a supermarket and a parking level with 145 slots. It is open daily from 10 AM to 8 PM.</p>
-      <p><a class="link" href="/malls/guagua/">Visit the Guagua page</a></p>
-    </div>
-  </article>
+  <GuaguaFeature eager>
+    <p>Pampanga’s first Victory mall has four air-conditioned storeys, a supermarket and a parking level with 145 slots. It is open daily from 10 AM to 8 PM.</p>
+  </GuaguaFeature>
 
   <section class="wrap section">
     <h2>Recent openings</h2>

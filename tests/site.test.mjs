@@ -42,8 +42,9 @@ test('internal links, images and anchors resolve', async () => {
   }
 });
 
-test('the closed Caloocan mall is not listed anywhere', () => {
-  for (const [file, body] of Object.entries(html)) assert.doesNotMatch(body, /central mall|samson road/i, file);
+test('only the eight current malls are listed', () => {
+  assert.equal(pages.filter((f) => /^malls\/.+\/index\.html$/.test(f)).length, 8);
+  for (const [file, body] of Object.entries(html)) assert.doesNotMatch(body, /central mall|samson road|uptown market|tarlac|victory plaza/i, file);
 });
 
 test('each page has one h1, a title and a description', () => {
@@ -52,4 +53,11 @@ test('each page has one h1, a title and a description', () => {
     assert.match(body, /<title>[^<]+<\/title>/, file);
     assert.match(body, /<meta name="description" content="[^"]+"/, file);
   }
+});
+
+test('leasing offers the PDF and email address, with no online form', () => {
+  const leasing = html['leasing/index.html'];
+  assert.match(leasing, /href="\/docs\/leasing-application-form\.pdf"/);
+  assert.match(leasing, /href="mailto:vcmcaloocan@victorymalls\.com"/);
+  for (const [file, body] of Object.entries(html)) assert.doesNotMatch(body, /<form[^>]*method="post"/i, file);
 });

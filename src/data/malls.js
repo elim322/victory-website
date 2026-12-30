@@ -54,11 +54,10 @@ export const malls = [
     address: 'Cardinal Santos Avenue, Guagua, Pampanga',
     hours: { open: 10, close: 20 },
     maps: maps('Victory Mall Guagua, Cardinal Santos Ave, Guagua, Pampanga'),
-    isNew: true,
     lead: 'The newest Victory mall: four air-conditioned storeys on Cardinal Santos Avenue, beside the Guagua public market.',
     body: 'Savemart opened on the ground floor in May 2026, and more restaurants and shops have followed through the year.',
     facts: [['Levels', '4'], ['Parking', '145 slots']],
-    images: ['guagua-1'],
+    images: [],
     transport: { car: ['On Cardinal Santos Avenue, Guagua', 'Parking level with 145 slots'] },
   },
   {
@@ -92,7 +91,7 @@ export const malls = [
     lead: 'A mall and the city’s wet and dry market under one roof on Mabini Avenue.',
     body: 'The ground and second floors are fully air-conditioned. Next door, the two-storey market building sells fish, meat, vegetables, rice and dry goods.',
     facts: [['Levels', '4'], ['Parking', '400 slots'], ['Opened', '8 December 2018']],
-    images: ['tanauan-1'],
+    images: [],
     transport: {
       car: ['Mabini Avenue, Tanauan', '400 slots, with a terminal for public utility vehicles'],
       jeepney: ['Lipa–Tanauan', 'Talisay–Tanauan', 'San Pablo–Tanauan', 'Calamba–Tanauan and Calamba–Lipa via Tanauan', 'Balibago (Sta. Rosa)–Tanauan, also via SLEX'],
@@ -149,35 +148,19 @@ export const malls = [
     lead: 'The first shopping center in Lemery, and the first Victory mall outside Metro Manila when it opened in 2010.',
     body: 'Citimart anchors the building, with its supermarket on the ground floor and department store upstairs.',
     facts: [['Shops', '114'], ['Parking', '100 slots'], ['Opened', '2010']],
-    images: ['lemery-1'],
+    images: [],
     transport: {
       car: ['Entrance on Mabini Street', 'Free parking'],
       bus: ['JAM Terminal'],
       tricycle: ['Lemery Poblacion, Taal, San Luis, Agoncillo and San Nicolas'],
     },
   },
-  {
-    id: 'tarlac',
-    name: 'Victory Uptown Market',
-    short: 'Tarlac',
-    region: 'Tarlac City, Tarlac',
-    address: 'Ninoy Aquino Boulevard, Barangay Mabini, Tarlac City',
-    // Google Maps marks this place "Permanently closed", so no hours are shown.
-    hours: null,
-    phone: '+63 45 982 6005',
-    maps: maps('Victory Uptown Market, Tarlac City'),
-    lead: 'A market of ten buildings for fresh produce, poultry, seafood, rice and housewares.',
-    body: 'Buildings are grouped by what they sell: wet market, rice, commercial stalls, the vegetable bagsakan and the homeware depot.',
-    facts: [['Buildings', '10'], ['Parking', '80 cars']],
-    images: ['tarlac-1'],
-    transport: { car: ['Ninoy Aquino Boulevard, Barangay Mabini', 'Parking for 80 cars'] },
-  },
 ];
 
 export const mallById = Object.fromEntries(malls.map((m) => [m.id, m]));
 
 const clock = (h) => `${h % 12 || 12}:00 ${h < 12 ? 'AM' : 'PM'}`;
-export const hoursText = (m) => (m.hours ? `${clock(m.hours.open)} – ${clock(m.hours.close)}` : 'Call before you visit');
+export const hoursText = (m) => `${clock(m.hours.open)} – ${clock(m.hours.close)}`;
 export const telHref = (p) => `tel:${p.replace(/\s/g, '')}`;
 
 export const transportLabels = {

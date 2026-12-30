@@ -3,4 +3,4 @@
 import { hoursText } from '../data/malls.js';
 const { mall } = Astro.props;
 ---
-<span class="status" data-open={mall.hours?.open} data-close={mall.hours?.close}><span class="status-now"></span>{hoursText(mall)}</span>
+<span class="status" data-open={mall.hours.open} data-close={mall.hours.close}><span class="status-now"></span>{hoursText(mall)}</span>
