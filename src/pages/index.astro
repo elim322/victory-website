@@ -6,6 +6,8 @@ import GuaguaFeature from '../components/GuaguaFeature.astro';
 import Status from '../components/Status.astro';
 import { malls, mallById } from '../data/malls.js';
 import { stores } from '../data/directory.js';
+import { reviews } from '../data/reviews.js';
+import Stars from '../components/Stars.astro';
 
 const rail = [
   ['Starbucks', 'antipolo'], ['Mart One Department Store', 'pasay'], ['National Book Store', 'antipolo'], ['Goldilocks', 'bulacan'],
@@ -64,6 +66,24 @@ const rail = [
       <p><a class="btn" href="/directory/">Open the directory</a></p>
     </div>
   </section>
+
+  <section class="wrap section" aria-labelledby="reviews-h">
+    <div class="section-head">
+      <h2 id="reviews-h">What shoppers say</h2>
+      <p class="credit">Reviews from Google</p>
+    </div>
+    <ul class="reviews">
+      {reviews.map((r) => (
+        <li>
+          <Stars rating={r.stars} />
+          <blockquote set:html={r.text.split('\n').map((l) => l.replaceAll('&','&amp;').replaceAll('<','&lt;').replaceAll('>','&gt;')).join('<br />')} />
+          <p class="who"><strong>{r.name}</strong><span>{r.when}</span></p>
+          <p class="where"><a href={`/malls/${r.mall}/`}>{mallById[r.mall].name}, {mallById[r.mall].short}</a></p>
+        </li>
+      ))}
+    </ul>
+  </section>
+  <script src="../scripts/reviews.js"></script>
 
   <section class="wrap section split">
     <div>
