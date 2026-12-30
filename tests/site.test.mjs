@@ -28,6 +28,22 @@ test('Cloudflare _redirects has the same rules as vercel.json', () => {
   assert.deepEqual(lines, redirects.map(([from, to]) => `${from} ${to} 301`));
 });
 
+test('_redirects stays within Cloudflare Pages limits', () => {
+  const lines = readFileSync(new URL('_redirects', dist), 'utf8').split('\n').filter((l) => l.startsWith('/'));
+  assert.ok(lines.length <= 2000);
+  for (const line of lines) {
+    assert.ok(line.length <= 1000, line);
+    assert.doesNotMatch(line.split(' ')[0], /[*:]/, 'only static redirects count towards the 2,000 limit');
+  }
+  assert.equal(new Set(redirects.map(([from]) => from)).size, redirects.length);
+});
+
+test('closed malls redirect to the malls list', () => {
+  const closed = redirects.filter(([from]) => /vcm|centralmall|tarlac|events2/i.test(from));
+  assert.equal(closed.length, 36);
+  for (const [from, to] of closed) assert.equal(to, '/malls/', from);
+});
+
 test('internal links, images and anchors resolve', async () => {
   const seen = new Set();
   for (const body of Object.values(html)) {
