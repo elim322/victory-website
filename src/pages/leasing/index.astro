@@ -1,0 +1,46 @@
+---
+import Base from '../../layouts/Base.astro';
+import Img from '../../components/Img.astro';
+---
+<Base title="Leasing" description="Lease a space at a Victory mall: requirements, application form and leasing office contact.">
+  <section class="mall-hero wide">
+    <Img id="bulacan-1" eager sizes="100vw" />
+    <div class="wrap mall-hero-text"><h1>Open a shop with us</h1><p>Affordable spaces for retailers, from tiangge stalls to anchor stores</p></div>
+  </section>
+
+  <section class="wrap section split">
+    <div>
+      <h2>What to send</h2>
+      <ol class="needs">
+        <li>Tenant application form</li>
+        <li>Letter of intent</li>
+        <li>Company profile</li>
+        <li>Concept paper</li>
+        <li>List of products or services, with prices</li>
+        <li>Layout or design of the area</li>
+      </ol>
+      <p class="actions"><a class="btn" href="/docs/leasing-application-form.pdf">Download the form (PDF, 3.7 MB)</a></p>
+      <p class="note">The form lists the other documents to attach. If your preferred mall is not on it, such as Guagua, name the mall in your letter of intent.</p>
+    </div>
+    <div class="contact-card">
+      <h2>Leasing office</h2>
+      <p><strong>Ms. Ricci R. Mangio</strong><br />Head, Leasing and Marketing</p>
+      <p>Email your form and documents to<br /><a href="mailto:rmangio@victorymalls.com">rmangio@victorymalls.com</a></p>
+    </div>
+  </section>
+
+  <section class="wrap section" id="spaces">
+    <h2>Sample spaces</h2>
+    <ul class="spaces">
+      <li>
+        <img src="/img/leasing/antipolo-lower-ground.webp" width="856" height="298" loading="lazy" alt="Vacant shop beside Tambunting Pawnshop on the lower ground floor in Antipolo, with its floor plan" />
+        <h3>Antipolo, lower ground floor</h3><p>4 m × 5 m, 20.35 sqm (219.04 sq ft)</p>
+      </li>
+      <li>
+        <img src="/img/leasing/pasay-lrt-walkway.webp" width="856" height="298" loading="lazy" alt="ATM space on the second floor LRT walkway in Pasay, with its floor plan" />
+        <h3>Pasay, second floor LRT walkway</h3><p>1 m × 1.2 m, 1.2 sqm (12.91 sq ft)</p>
+      </li>
+    </ul>
+    <p class="note">These show typical sizes. Ask the leasing office which spaces are available now.</p>
+  </section>
+</Base>

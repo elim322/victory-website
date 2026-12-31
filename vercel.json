@@ -1,0 +1,378 @@
+{
+  "$schema": "https://openapi.vercel.sh/vercel.json",
+  "framework": "astro",
+  "buildCommand": "npm run build",
+  "outputDirectory": "dist",
+  "redirects": [
+    {
+      "source": "/index\\.html",
+      "destination": "/",
+      "statusCode": 301
+    },
+    {
+      "source": "/aboutus\\.html",
+      "destination": "/about/",
+      "statusCode": 301
+    },
+    {
+      "source": "/contactus\\.html",
+      "destination": "/contact/",
+      "statusCode": 301
+    },
+    {
+      "source": "/contactusls\\.html",
+      "destination": "/leasing/",
+      "statusCode": 301
+    },
+    {
+      "source": "/contactusrf\\.html",
+      "destination": "/leasing/#spaces",
+      "statusCode": 301
+    },
+    {
+      "source": "/contactusvpmrf\\.html",
+      "destination": "/leasing/#spaces",
+      "statusCode": 301
+    },
+    {
+      "source": "/contactusvpsrf\\.html",
+      "destination": "/leasing/#spaces",
+      "statusCode": 301
+    },
+    {
+      "source": "/eventss\\.html",
+      "destination": "/whats-new/",
+      "statusCode": 301
+    },
+    {
+      "source": "/events1\\.html",
+      "destination": "/whats-new/#past-events",
+      "statusCode": 301
+    },
+    {
+      "source": "/gallery\\.html",
+      "destination": "/csr/#habagat",
+      "statusCode": 301
+    },
+    {
+      "source": "/gallery2\\.html",
+      "destination": "/csr/#yolanda",
+      "statusCode": 301
+    },
+    {
+      "source": "/gallery3\\.html",
+      "destination": "/csr/#child-haus",
+      "statusCode": 301
+    },
+    {
+      "source": "/support\\.html",
+      "destination": "/csr/",
+      "statusCode": 301
+    },
+    {
+      "source": "/gettingtherevps\\.html",
+      "destination": "/getting-there/#antipolo",
+      "statusCode": 301
+    },
+    {
+      "source": "/gettingtherevpm\\.html",
+      "destination": "/getting-there/#pasay",
+      "statusCode": 301
+    },
+    {
+      "source": "/gettingtherevtc\\.html",
+      "destination": "/getting-there/#bulacan",
+      "statusCode": 301
+    },
+    {
+      "source": "/gettingtherevtcl\\.html",
+      "destination": "/getting-there/#lemery",
+      "statusCode": 301
+    },
+    {
+      "source": "/leasingvps\\.html",
+      "destination": "/leasing/",
+      "statusCode": 301
+    },
+    {
+      "source": "/leasingvpm\\.html",
+      "destination": "/leasing/",
+      "statusCode": 301
+    },
+    {
+      "source": "/leasingvtc\\.html",
+      "destination": "/leasing/",
+      "statusCode": 301
+    },
+    {
+      "source": "/leasingvtcl\\.html",
+      "destination": "/leasing/",
+      "statusCode": 301
+    },
+    {
+      "source": "/whatsnewvps\\.html",
+      "destination": "/whats-new/",
+      "statusCode": 301
+    },
+    {
+      "source": "/whatsnewvpm\\.html",
+      "destination": "/whats-new/",
+      "statusCode": 301
+    },
+    {
+      "source": "/whatsnewvtc\\.html",
+      "destination": "/whats-new/",
+      "statusCode": 301
+    },
+    {
+      "source": "/whatsnewvtcl\\.html",
+      "destination": "/whats-new/",
+      "statusCode": 301
+    },
+    {
+      "source": "/victorypark&shopantipolo\\.html",
+      "destination": "/malls/antipolo/",
+      "statusCode": 301
+    },
+    {
+      "source": "/victorypark%26shopantipolo\\.html",
+      "destination": "/malls/antipolo/",
+      "statusCode": 301
+    },
+    {
+      "source": "/vmpas\\.html",
+      "destination": "/malls/pasay/",
+      "statusCode": 301
+    },
+    {
+      "source": "/victorytowncenterbulacan\\.html",
+      "destination": "/malls/bulacan/",
+      "statusCode": 301
+    },
+    {
+      "source": "/victorytowncenterlemery\\.html",
+      "destination": "/malls/lemery/",
+      "statusCode": 301
+    },
+    {
+      "source": "/victorymall&markettanauan\\.html",
+      "destination": "/malls/tanauan/",
+      "statusCode": 301
+    },
+    {
+      "source": "/victorymall%26markettanauan\\.html",
+      "destination": "/malls/tanauan/",
+      "statusCode": 301
+    },
+    {
+      "source": "/victorylacsonunderpass\\.html",
+      "destination": "/malls/quiapo/",
+      "statusCode": 301
+    },
+    {
+      "source": "/victoryfoodmarket\\.html",
+      "destination": "/malls/baclaran/",
+      "statusCode": 301
+    },
+    {
+      "source": "/victoryuptownmarkettarlac\\.html",
+      "destination": "/malls/",
+      "statusCode": 301
+    },
+    {
+      "source": "/victorycentralmallcaloocan\\.html",
+      "destination": "/malls/",
+      "statusCode": 301
+    },
+    {
+      "source": "/vcmfeatures\\.html",
+      "destination": "/malls/",
+      "statusCode": 301
+    },
+    {
+      "source": "/contactusvcmrf\\.html",
+      "destination": "/malls/",
+      "statusCode": 301
+    },
+    {
+      "source": "/leasingvcm\\.html",
+      "destination": "/malls/",
+      "statusCode": 301
+    },
+    {
+      "source": "/gettingtherevcm\\.html",
+      "destination": "/malls/",
+      "statusCode": 301
+    },
+    {
+      "source": "/whatsnewvcm\\.html",
+      "destination": "/malls/",
+      "statusCode": 301
+    },
+    {
+      "source": "/eventsvcm\\.html",
+      "destination": "/malls/",
+      "statusCode": 301
+    },
+    {
+      "source": "/eventsvcm1\\.html",
+      "destination": "/malls/",
+      "statusCode": 301
+    },
+    {
+      "source": "/events2\\.html",
+      "destination": "/malls/",
+      "statusCode": 301
+    },
+    {
+      "source": "/storedirectoryvcm\\.html",
+      "destination": "/malls/",
+      "statusCode": 301
+    },
+    {
+      "source": "/storedirectoryvcmA\\.html",
+      "destination": "/malls/",
+      "statusCode": 301
+    },
+    {
+      "source": "/storedirectoryvcmB\\.html",
+      "destination": "/malls/",
+      "statusCode": 301
+    },
+    {
+      "source": "/storedirectoryvcmC\\.html",
+      "destination": "/malls/",
+      "statusCode": 301
+    },
+    {
+      "source": "/storedirectoryvcmD\\.html",
+      "destination": "/malls/",
+      "statusCode": 301
+    },
+    {
+      "source": "/storedirectoryvcmE\\.html",
+      "destination": "/malls/",
+      "statusCode": 301
+    },
+    {
+      "source": "/storedirectoryvcmF\\.html",
+      "destination": "/malls/",
+      "statusCode": 301
+    },
+    {
+      "source": "/storedirectoryvcmG\\.html",
+      "destination": "/malls/",
+      "statusCode": 301
+    },
+    {
+      "source": "/storedirectoryvcmH\\.html",
+      "destination": "/malls/",
+      "statusCode": 301
+    },
+    {
+      "source": "/storedirectoryvcmI\\.html",
+      "destination": "/malls/",
+      "statusCode": 301
+    },
+    {
+      "source": "/storedirectoryvcmJ\\.html",
+      "destination": "/malls/",
+      "statusCode": 301
+    },
+    {
+      "source": "/storedirectoryvcmK\\.html",
+      "destination": "/malls/",
+      "statusCode": 301
+    },
+    {
+      "source": "/storedirectoryvcmL\\.html",
+      "destination": "/malls/",
+      "statusCode": 301
+    },
+    {
+      "source": "/storedirectoryvcmM\\.html",
+      "destination": "/malls/",
+      "statusCode": 301
+    },
+    {
+      "source": "/storedirectoryvcmN\\.html",
+      "destination": "/malls/",
+      "statusCode": 301
+    },
+    {
+      "source": "/storedirectoryvcmP\\.html",
+      "destination": "/malls/",
+      "statusCode": 301
+    },
+    {
+      "source": "/storedirectoryvcmR\\.html",
+      "destination": "/malls/",
+      "statusCode": 301
+    },
+    {
+      "source": "/storedirectoryvcmS\\.html",
+      "destination": "/malls/",
+      "statusCode": 301
+    },
+    {
+      "source": "/storedirectoryvcmT\\.html",
+      "destination": "/malls/",
+      "statusCode": 301
+    },
+    {
+      "source": "/storedirectoryvcmU\\.html",
+      "destination": "/malls/",
+      "statusCode": 301
+    },
+    {
+      "source": "/storedirectoryvcmV\\.html",
+      "destination": "/malls/",
+      "statusCode": 301
+    },
+    {
+      "source": "/storedirectoryvcmW\\.html",
+      "destination": "/malls/",
+      "statusCode": 301
+    },
+    {
+      "source": "/storedirectoryvcmX\\.html",
+      "destination": "/malls/",
+      "statusCode": 301
+    },
+    {
+      "source": "/storedirectoryvcmY\\.html",
+      "destination": "/malls/",
+      "statusCode": 301
+    },
+    {
+      "source": "/storedirectoryvcmZ\\.html",
+      "destination": "/malls/",
+      "statusCode": 301
+    },
+    {
+      "source": "/images/storedirectoryvcmH\\.html",
+      "destination": "/malls/",
+      "statusCode": 301
+    },
+    {
+      "source": "/jss/jquery-ui-1\\.11\\.0\\.custom/index\\.html",
+      "destination": "/",
+      "statusCode": 301
+    },
+    {
+      "source": "/gettingthere\\.html",
+      "destination": "/getting-there/",
+      "statusCode": 301
+    },
+    {
+      "source": "/promotions\\.html",
+      "destination": "/whats-new/",
+      "statusCode": 301
+    },
+    {
+      "source": "/shopdirectory\\.html",
+      "destination": "/directory/",
+      "statusCode": 301
+    }
+  ]
+}

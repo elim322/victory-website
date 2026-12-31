@@ -1,0 +1,33 @@
+---
+import Base from '../layouts/Base.astro';
+import images from '../data/images.json';
+const work = [
+  ['habagat', 'Habagat flood relief, 2013', 'Victory Malls helped flood victims of typhoon Maring and the habagat rains in Caloocan, Antipolo and Pasay.', 'Habagat flood relief'],
+  ['yolanda', 'Typhoon Yolanda relief', 'The group donated tons of rice, canned goods and medicine to Leyte, Western Samar and Eastern Samar after super typhoon Yolanda.', 'Yolanda relief'],
+  ['child-haus', 'Child Haus', 'Staff visited the Child Haus foundation to support children with cancer.', 'Child Haus visit'],
+];
+---
+<Base title="Community work" description="Relief drives and community support by the Victory Malls group.">
+  <header class="wrap page-head"><h1>Community work</h1><p>How the Victory Malls group has helped in its cities and beyond.</p></header>
+  {work.map(([id, title, text, alt]) => (
+    <section class="wrap csr" id={id}>
+      <div><h2>{title}</h2><p>{text}</p></div>
+      <ul class="photos">
+        {images.csr[id].map((p, i) => (
+          <li hidden={i >= 6}><a href={p.src}><img src={p.src} width={p.w} height={p.h} loading="lazy" alt={`${alt}, photo ${i + 1} of ${images.csr[id].length}`} /></a></li>
+        ))}
+      </ul>
+      {images.csr[id].length > 6 && <p class="more"><button class="btn btn-outline" type="button">Show all {images.csr[id].length} photos</button></p>}
+    </section>
+  ))}
+  <script>
+    for (const btn of document.querySelectorAll<HTMLButtonElement>('.csr .more button')) {
+      btn.addEventListener('click', () => {
+        const hidden = btn.closest('.csr')!.querySelectorAll<HTMLElement>('.photos li[hidden]');
+        hidden.forEach((li) => (li.hidden = false));
+        hidden[0].querySelector('a')!.focus();
+        btn.parentElement!.remove();
+      });
+    }
+  </script>
+</Base>

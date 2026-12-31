@@ -1,0 +1,15 @@
+---
+import MallPhoto from './MallPhoto.astro';
+import { mallById } from '../data/malls.js';
+import { photoOf } from '../data/photos.js';
+const { eager = false } = Astro.props;
+const hasPhoto = Boolean(photoOf('guagua'));
+---
+<section class:list={['wrap', 'feature', { plain: !hasPhoto }]}>
+  {hasPhoto && <div class="feature-img"><MallPhoto mall={mallById.guagua} eager={eager} /></div>}
+  <h2 class="feature-title">Victory Mall Guagua is open</h2>
+  <div class="feature-text">
+    <slot />
+    <p><a class="link" href="/malls/guagua/">Visit the Guagua page</a></p>
+  </div>
+</section>

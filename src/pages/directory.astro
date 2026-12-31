@@ -1,0 +1,47 @@
+---
+import Base from '../layouts/Base.astro';
+import StoreCard from '../components/StoreCard.astro';
+import { malls } from '../data/malls.js';
+import { categories } from '../data/categories.js';
+import { stores, storesIn } from '../data/directory.js';
+const letters = ['#', ...'ABCDEFGHIJKLMNOPQRSTUVWXYZ'];
+---
+<Base title="Store directory" description="Search stores, restaurants and services at every Victory mall by name, category or location.">
+  <header class="wrap page-head"><h1>Store directory</h1></header>
+  <form id="filters" class="filters" action="/directory/">
+    <div class="wrap">
+      <div class="filter-row">
+        <div class="field">
+          <label for="q">Store or category</label>
+          <input id="q" name="q" type="search" autocomplete="off" />
+        </div>
+        <div class="field">
+          <label for="mall">Mall</label>
+          <select id="mall" name="mall">
+            <option value="">All malls</option>
+            {malls.filter((m) => storesIn(m.id).length).map((m) => <option value={m.id}>{m.short}</option>)}
+          </select>
+        </div>
+      </div>
+      <fieldset class="chips">
+        <legend class="sr">Category</legend>
+        <label><input type="radio" name="cat" value="" checked /><span>All</span></label>
+        {Object.entries(categories).map(([k, v]) => <label><input type="radio" name="cat" value={k} /><span>{v}</span></label>)}
+      </fieldset>
+      <div class="az" role="group" aria-label="First letter">
+        <button type="button" value="" aria-pressed="true">All</button>
+        {letters.map((l) => <button type="button" value={l} aria-pressed="false" aria-label={l === '#' ? 'Starts with a number' : l}>{l}</button>)}
+      </div>
+    </div>
+  </form>
+  <section class="wrap results" aria-label="Stores">
+    <p id="count" role="status">{stores.length} stores</p>
+    <ul class="store-list">{stores.map((s) => <StoreCard store={s} />)}</ul>
+    <div id="empty" hidden>
+      <p>No stores match those filters.</p>
+      <button class="btn btn-dark" type="button" id="clear">Clear filters</button>
+    </div>
+    <p class="note">Stores change often. To confirm one is open, call the mall first: <a href="/contact/">phone numbers</a>.</p>
+  </section>
+  <script src="../scripts/directory.js"></script>
+</Base>

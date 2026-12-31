@@ -1,0 +1,818 @@
+{
+ "malls": {
+  "antipolo-1": {
+   "src": "/img/malls/antipolo-1",
+   "widths": [
+    640,
+    1280,
+    1920,
+    2560
+   ],
+   "w": 2560,
+   "h": 1920,
+   "alt": "The glass atrium and front entrance of Victory Park & Shop in Antipolo",
+   "source": "https://commons.wikimedia.org/wiki/File:6024Antipolo_City_Landmarks_44.jpg",
+   "author": "Judgefloro",
+   "license": "CC0",
+   "licenseUrl": "https://creativecommons.org/publicdomain/zero/1.0/deed.en",
+   "origin": "commons",
+   "title": "6024Antipolo City Landmarks 44.jpg",
+   "date": "2019-04-28",
+   "mod": "Resized"
+  },
+  "antipolo-2": {
+   "src": "/img/malls/antipolo-2",
+   "widths": [
+    640,
+    1280,
+    1920
+   ],
+   "w": 1920,
+   "h": 1446,
+   "alt": "Victory Park & Shop in Antipolo with Starbucks and Tokyo Tokyo on its lower floors, July 2024",
+   "source": "https://commons.wikimedia.org/wiki/File:Victory_Park_%26_Shop,_Antipolo,_Rizal,_Jul_2024.jpg",
+   "author": "Ralff Nestor Nacor",
+   "license": "CC BY-SA 4.0",
+   "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+   "origin": "commons",
+   "title": "Victory Park & Shop, Antipolo, Rizal, Jul 2024.jpg",
+   "date": "2024-07-02",
+   "mod": "Resized"
+  },
+  "antipolo-3": {
+   "src": "/img/malls/antipolo-3",
+   "widths": [
+    640,
+    1280,
+    1920
+   ],
+   "w": 1920,
+   "h": 1440,
+   "alt": "Victory Park & Shop sign on the glass atrium in Antipolo",
+   "source": "https://commons.wikimedia.org/wiki/File:5972Antipolo_City_Landmarks_29.jpg",
+   "author": "Judgefloro",
+   "license": "CC0",
+   "licenseUrl": "https://creativecommons.org/publicdomain/zero/1.0/deed.en",
+   "origin": "commons",
+   "title": "5972Antipolo City Landmarks 29.jpg",
+   "date": "2019-04-28",
+   "mod": "Resized"
+  },
+  "pasay-1": {
+   "src": "/img/malls/pasay-1",
+   "widths": [
+    640,
+    1280,
+    1920,
+    2560
+   ],
+   "w": 2560,
+   "h": 1920,
+   "alt": "Victory Pasay Mall entrance sign above McDonald's and KFC",
+   "source": "https://commons.wikimedia.org/wiki/File:02328jfArnaiz_Avenue_Libertad_Station_Victory_Mall_Church_Pasay_Cityfvf_10.jpg",
+   "author": "Judgefloro",
+   "license": "Public domain",
+   "licenseUrl": "",
+   "origin": "commons",
+   "title": "02328jfArnaiz Avenue Libertad Station Victory Mall Church Pasay Cityfvf 10.jpg",
+   "date": "2016-06-11",
+   "mod": "Resized"
+  },
+  "bulacan-1": {
+   "src": "/img/malls/bulacan-1",
+   "widths": [
+    640,
+    1280,
+    1920,
+    2560
+   ],
+   "w": 2560,
+   "h": 1920,
+   "alt": "Victory Town Center and Puregold Jr. signs on the mall in San Jose del Monte",
+   "source": "https://commons.wikimedia.org/wiki/File:Jf7114Victory_Town_Center_San_Jose_del_Monte_Bulacanfvf_24.JPG",
+   "author": "Judgefloro",
+   "license": "CC BY-SA 4.0",
+   "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+   "origin": "commons",
+   "title": "Jf7114Victory Town Center San Jose del Monte Bulacanfvf 24.JPG",
+   "date": "2015-04-09",
+   "mod": "Resized"
+  },
+  "bulacan-2": {
+   "src": "/img/malls/bulacan-2",
+   "widths": [
+    640,
+    1280,
+    1920
+   ],
+   "w": 1920,
+   "h": 1440,
+   "alt": "Side view of Victory Town Center in San Jose del Monte, Bulacan",
+   "source": "https://commons.wikimedia.org/wiki/File:Jf7114Victory_Town_Center_San_Jose_del_Monte_Bulacanfvf_21.JPG",
+   "author": "Judgefloro",
+   "license": "CC BY-SA 4.0",
+   "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+   "origin": "commons",
+   "title": "Jf7114Victory Town Center San Jose del Monte Bulacanfvf 21.JPG",
+   "date": "2015-04-09",
+   "mod": "Resized"
+  },
+  "bulacan-3": {
+   "src": "/img/malls/bulacan-3",
+   "widths": [
+    640,
+    1280,
+    1920
+   ],
+   "w": 1920,
+   "h": 1440,
+   "alt": "Tricycles waiting outside Victory Town Center in San Jose del Monte",
+   "source": "https://commons.wikimedia.org/wiki/File:Jf7114Victory_Town_Center_San_Jose_del_Monte_Bulacanfvf_20.JPG",
+   "author": "Judgefloro",
+   "license": "CC BY-SA 4.0",
+   "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+   "origin": "commons",
+   "title": "Jf7114Victory Town Center San Jose del Monte Bulacanfvf 20.JPG",
+   "date": "2015-04-09",
+   "mod": "Resized"
+  },
+  "quiapo-1": {
+   "src": "/img/malls/quiapo-1",
+   "widths": [
+    640,
+    1280,
+    1920,
+    2560
+   ],
+   "w": 2560,
+   "h": 1928,
+   "alt": "Entrance to Victory Lacson Underpass in Quiapo, Manila",
+   "source": "https://commons.wikimedia.org/wiki/File:Victory_Lacson_Underpass,_Quiapo,_Manila.jpg",
+   "author": "Ralff Nestor Nacor",
+   "license": "CC BY-SA 4.0",
+   "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+   "origin": "commons",
+   "title": "Victory Lacson Underpass, Quiapo, Manila.jpg",
+   "date": "2025-02-15",
+   "mod": "Resized"
+  },
+  "quiapo-2": {
+   "src": "/img/malls/quiapo-2",
+   "widths": [
+    640,
+    1280,
+    1920
+   ],
+   "w": 1920,
+   "h": 1280,
+   "alt": "Shoppers in the Lacson underpass concourse, Quiapo",
+   "source": "https://commons.wikimedia.org/wiki/File:Lacson_underground_market,_Quiapo.jpg",
+   "author": "shankar s. from Poona (pune), India",
+   "license": "CC BY 2.0",
+   "licenseUrl": "https://creativecommons.org/licenses/by/2.0",
+   "origin": "commons",
+   "title": "Lacson underground market, Quiapo.jpg",
+   "date": "2013-05-01",
+   "mod": "Resized"
+  },
+  "baclaran-1": {
+   "src": "/img/malls/baclaran-1",
+   "widths": [
+    640,
+    890
+   ],
+   "w": 890,
+   "h": 333,
+   "alt": "Victory Food Market building on Redemptorist Road, Baclaran",
+   "source": "https://github.com/elim322/victory-website/blob/main/images/vfm.jpg",
+   "author": "Victory Malls",
+   "license": "Victory Malls' own image, from its previous website",
+   "origin": "victory",
+   "mod": "Red border cropped off"
+  }
+ },
+ "stores": {
+  "vpsslide23-1": {
+   "src": "/img/stores/vpsslide23-1.webp",
+   "source": "https://github.com/elim322/victory-website/blob/main/images/vpsslide23.jpg",
+   "author": "Victory Malls",
+   "license": "Victory Malls' own image, from its previous website",
+   "origin": "victory",
+   "mod": "One frame cropped from a three-photo strip"
+  },
+  "vpsslide17-2": {
+   "src": "/img/stores/vpsslide17-2.webp",
+   "source": "https://github.com/elim322/victory-website/blob/main/images/vpsslide17.jpg",
+   "author": "Victory Malls",
+   "license": "Victory Malls' own image, from its previous website",
+   "origin": "victory",
+   "mod": "One frame cropped from a three-photo strip"
+  },
+  "vpmslide-2": {
+   "src": "/img/stores/vpmslide-2.webp",
+   "source": "https://github.com/elim322/victory-website/blob/main/images/vpmslide.jpg",
+   "author": "Victory Malls",
+   "license": "Victory Malls' own image, from its previous website",
+   "origin": "victory",
+   "mod": "One frame cropped from a three-photo strip"
+  },
+  "vpsslide5-2": {
+   "src": "/img/stores/vpsslide5-2.webp",
+   "source": "https://github.com/elim322/victory-website/blob/main/images/vpsslide5.jpg",
+   "author": "Victory Malls",
+   "license": "Victory Malls' own image, from its previous website",
+   "origin": "victory",
+   "mod": "One frame cropped from a three-photo strip"
+  },
+  "vpsslide19-1": {
+   "src": "/img/stores/vpsslide19-1.webp",
+   "source": "https://github.com/elim322/victory-website/blob/main/images/vpsslide19.jpg",
+   "author": "Victory Malls",
+   "license": "Victory Malls' own image, from its previous website",
+   "origin": "victory",
+   "mod": "One frame cropped from a three-photo strip"
+  },
+  "vpsslide23-2": {
+   "src": "/img/stores/vpsslide23-2.webp",
+   "source": "https://github.com/elim322/victory-website/blob/main/images/vpsslide23.jpg",
+   "author": "Victory Malls",
+   "license": "Victory Malls' own image, from its previous website",
+   "origin": "victory",
+   "mod": "One frame cropped from a three-photo strip"
+  },
+  "vtcbslide5-1": {
+   "src": "/img/stores/vtcbslide5-1.webp",
+   "source": "https://github.com/elim322/victory-website/blob/main/images/vtcbslide5.jpg",
+   "author": "Victory Malls",
+   "license": "Victory Malls' own image, from its previous website",
+   "origin": "victory",
+   "mod": "One frame cropped from a three-photo strip"
+  },
+  "vtcslide8-3": {
+   "src": "/img/stores/vtcslide8-3.webp",
+   "source": "https://github.com/elim322/victory-website/blob/main/images/vtcslide8.jpg",
+   "author": "Victory Malls",
+   "license": "Victory Malls' own image, from its previous website",
+   "origin": "victory",
+   "mod": "One frame cropped from a three-photo strip"
+  },
+  "vpmslide011-2": {
+   "src": "/img/stores/vpmslide011-2.webp",
+   "source": "https://github.com/elim322/victory-website/blob/main/images/vpmslide011.jpg",
+   "author": "Victory Malls",
+   "license": "Victory Malls' own image, from its previous website",
+   "origin": "victory",
+   "mod": "One frame cropped from a three-photo strip"
+  },
+  "vpsslide26-2": {
+   "src": "/img/stores/vpsslide26-2.webp",
+   "source": "https://github.com/elim322/victory-website/blob/main/images/vpsslide26.jpg",
+   "author": "Victory Malls",
+   "license": "Victory Malls' own image, from its previous website",
+   "origin": "victory",
+   "mod": "One frame cropped from a three-photo strip"
+  },
+  "vtcslide1-2": {
+   "src": "/img/stores/vtcslide1-2.webp",
+   "source": "https://github.com/elim322/victory-website/blob/main/images/vtcslide1.jpg",
+   "author": "Victory Malls",
+   "license": "Victory Malls' own image, from its previous website",
+   "origin": "victory",
+   "mod": "One frame cropped from a three-photo strip"
+  },
+  "vtcslide1-3": {
+   "src": "/img/stores/vtcslide1-3.webp",
+   "source": "https://github.com/elim322/victory-website/blob/main/images/vtcslide1.jpg",
+   "author": "Victory Malls",
+   "license": "Victory Malls' own image, from its previous website",
+   "origin": "victory",
+   "mod": "One frame cropped from a three-photo strip"
+  },
+  "vpmslide1-2": {
+   "src": "/img/stores/vpmslide1-2.webp",
+   "source": "https://github.com/elim322/victory-website/blob/main/images/vpmslide1.jpg",
+   "author": "Victory Malls",
+   "license": "Victory Malls' own image, from its previous website",
+   "origin": "victory",
+   "mod": "One frame cropped from a three-photo strip"
+  },
+  "vpsslide22-1": {
+   "src": "/img/stores/vpsslide22-1.webp",
+   "source": "https://github.com/elim322/victory-website/blob/main/images/vpsslide22.jpg",
+   "author": "Victory Malls",
+   "license": "Victory Malls' own image, from its previous website",
+   "origin": "victory",
+   "mod": "One frame cropped from a three-photo strip"
+  },
+  "vpmslide17-2": {
+   "src": "/img/stores/vpmslide17-2.webp",
+   "source": "https://github.com/elim322/victory-website/blob/main/images/vpmslide17.jpg",
+   "author": "Victory Malls",
+   "license": "Victory Malls' own image, from its previous website",
+   "origin": "victory",
+   "mod": "One frame cropped from a three-photo strip"
+  },
+  "vpsslide2-3": {
+   "src": "/img/stores/vpsslide2-3.webp",
+   "source": "https://github.com/elim322/victory-website/blob/main/images/vpsslide2.jpg",
+   "author": "Victory Malls",
+   "license": "Victory Malls' own image, from its previous website",
+   "origin": "victory",
+   "mod": "One frame cropped from a three-photo strip"
+  },
+  "vpmslide-1": {
+   "src": "/img/stores/vpmslide-1.webp",
+   "source": "https://github.com/elim322/victory-website/blob/main/images/vpmslide.jpg",
+   "author": "Victory Malls",
+   "license": "Victory Malls' own image, from its previous website",
+   "origin": "victory",
+   "mod": "One frame cropped from a three-photo strip"
+  },
+  "vpmslide06-2": {
+   "src": "/img/stores/vpmslide06-2.webp",
+   "source": "https://github.com/elim322/victory-website/blob/main/images/vpmslide06.jpg",
+   "author": "Victory Malls",
+   "license": "Victory Malls' own image, from its previous website",
+   "origin": "victory",
+   "mod": "One frame cropped from a three-photo strip"
+  },
+  "vtcslide1-1": {
+   "src": "/img/stores/vtcslide1-1.webp",
+   "source": "https://github.com/elim322/victory-website/blob/main/images/vtcslide1.jpg",
+   "author": "Victory Malls",
+   "license": "Victory Malls' own image, from its previous website",
+   "origin": "victory",
+   "mod": "One frame cropped from a three-photo strip"
+  },
+  "vpmslide1-1": {
+   "src": "/img/stores/vpmslide1-1.webp",
+   "source": "https://github.com/elim322/victory-website/blob/main/images/vpmslide1.jpg",
+   "author": "Victory Malls",
+   "license": "Victory Malls' own image, from its previous website",
+   "origin": "victory",
+   "mod": "One frame cropped from a three-photo strip"
+  },
+  "vpmslide19-3": {
+   "src": "/img/stores/vpmslide19-3.webp",
+   "source": "https://github.com/elim322/victory-website/blob/main/images/vpmslide19.jpg",
+   "author": "Victory Malls",
+   "license": "Victory Malls' own image, from its previous website",
+   "origin": "victory",
+   "mod": "One frame cropped from a three-photo strip"
+  },
+  "vpmslide19-1": {
+   "src": "/img/stores/vpmslide19-1.webp",
+   "source": "https://github.com/elim322/victory-website/blob/main/images/vpmslide19.jpg",
+   "author": "Victory Malls",
+   "license": "Victory Malls' own image, from its previous website",
+   "origin": "victory",
+   "mod": "One frame cropped from a three-photo strip"
+  },
+  "vpsslide12-1": {
+   "src": "/img/stores/vpsslide12-1.webp",
+   "source": "https://github.com/elim322/victory-website/blob/main/images/vpsslide12.jpg",
+   "author": "Victory Malls",
+   "license": "Victory Malls' own image, from its previous website",
+   "origin": "victory",
+   "mod": "One frame cropped from a three-photo strip"
+  },
+  "vpsslide1-3": {
+   "src": "/img/stores/vpsslide1-3.webp",
+   "source": "https://github.com/elim322/victory-website/blob/main/images/vpsslide1.jpg",
+   "author": "Victory Malls",
+   "license": "Victory Malls' own image, from its previous website",
+   "origin": "victory",
+   "mod": "One frame cropped from a three-photo strip"
+  },
+  "vtcbslide1-1": {
+   "src": "/img/stores/vtcbslide1-1.webp",
+   "source": "https://github.com/elim322/victory-website/blob/main/images/vtcbslide1.jpg",
+   "author": "Victory Malls",
+   "license": "Victory Malls' own image, from its previous website",
+   "origin": "victory",
+   "mod": "One frame cropped from a three-photo strip"
+  },
+  "vpmslide1-3": {
+   "src": "/img/stores/vpmslide1-3.webp",
+   "source": "https://github.com/elim322/victory-website/blob/main/images/vpmslide1.jpg",
+   "author": "Victory Malls",
+   "license": "Victory Malls' own image, from its previous website",
+   "origin": "victory",
+   "mod": "One frame cropped from a three-photo strip"
+  },
+  "vpsslide17-3": {
+   "src": "/img/stores/vpsslide17-3.webp",
+   "source": "https://github.com/elim322/victory-website/blob/main/images/vpsslide17.jpg",
+   "author": "Victory Malls",
+   "license": "Victory Malls' own image, from its previous website",
+   "origin": "victory",
+   "mod": "One frame cropped from a three-photo strip"
+  },
+  "vpsslide013-2": {
+   "src": "/img/stores/vpsslide013-2.webp",
+   "source": "https://github.com/elim322/victory-website/blob/main/images/vpsslide013.jpg",
+   "author": "Victory Malls",
+   "license": "Victory Malls' own image, from its previous website",
+   "origin": "victory",
+   "mod": "One frame cropped from a three-photo strip"
+  },
+  "vpsslide17-1": {
+   "src": "/img/stores/vpsslide17-1.webp",
+   "source": "https://github.com/elim322/victory-website/blob/main/images/vpsslide17.jpg",
+   "author": "Victory Malls",
+   "license": "Victory Malls' own image, from its previous website",
+   "origin": "victory",
+   "mod": "One frame cropped from a three-photo strip"
+  }
+ },
+ "csr": {
+  "habagat": [
+   {
+    "src": "/img/csr/habagat-1.webp",
+    "w": 800,
+    "h": 600,
+    "file": "gallery/img/ls/1.jpg"
+   },
+   {
+    "src": "/img/csr/habagat-2.webp",
+    "w": 800,
+    "h": 600,
+    "file": "gallery/img/ls/2.jpg"
+   },
+   {
+    "src": "/img/csr/habagat-3.webp",
+    "w": 800,
+    "h": 600,
+    "file": "gallery/img/ls/3.jpg"
+   },
+   {
+    "src": "/img/csr/habagat-4.webp",
+    "w": 800,
+    "h": 600,
+    "file": "gallery/img/ls/4.jpg"
+   },
+   {
+    "src": "/img/csr/habagat-5.webp",
+    "w": 800,
+    "h": 600,
+    "file": "gallery/img/ls/5.jpg"
+   },
+   {
+    "src": "/img/csr/habagat-6.webp",
+    "w": 800,
+    "h": 600,
+    "file": "gallery/img/ls/6.jpg"
+   },
+   {
+    "src": "/img/csr/habagat-7.webp",
+    "w": 800,
+    "h": 600,
+    "file": "gallery/img/ls/7.jpg"
+   },
+   {
+    "src": "/img/csr/habagat-8.webp",
+    "w": 800,
+    "h": 600,
+    "file": "gallery/img/ls/8.jpg"
+   },
+   {
+    "src": "/img/csr/habagat-9.webp",
+    "w": 800,
+    "h": 600,
+    "file": "gallery/img/ls/9.jpg"
+   },
+   {
+    "src": "/img/csr/habagat-10.webp",
+    "w": 800,
+    "h": 600,
+    "file": "gallery/img/ls/10.jpg"
+   },
+   {
+    "src": "/img/csr/habagat-11.webp",
+    "w": 800,
+    "h": 600,
+    "file": "gallery/img/ls/11.jpg"
+   },
+   {
+    "src": "/img/csr/habagat-12.webp",
+    "w": 800,
+    "h": 600,
+    "file": "gallery/img/ls/12.jpg"
+   }
+  ],
+  "yolanda": [
+   {
+    "src": "/img/csr/yolanda-1.webp",
+    "w": 800,
+    "h": 600,
+    "file": "gallery/img/ls/y1.jpg"
+   },
+   {
+    "src": "/img/csr/yolanda-2.webp",
+    "w": 800,
+    "h": 600,
+    "file": "gallery/img/ls/y2.jpg"
+   },
+   {
+    "src": "/img/csr/yolanda-3.webp",
+    "w": 800,
+    "h": 600,
+    "file": "gallery/img/ls/y3.jpg"
+   },
+   {
+    "src": "/img/csr/yolanda-4.webp",
+    "w": 800,
+    "h": 600,
+    "file": "gallery/img/ls/y4.jpg"
+   },
+   {
+    "src": "/img/csr/yolanda-5.webp",
+    "w": 800,
+    "h": 600,
+    "file": "gallery/img/ls/y5.jpg"
+   },
+   {
+    "src": "/img/csr/yolanda-6.webp",
+    "w": 800,
+    "h": 600,
+    "file": "gallery/img/ls/y6.jpg"
+   },
+   {
+    "src": "/img/csr/yolanda-7.webp",
+    "w": 800,
+    "h": 600,
+    "file": "gallery/img/ls/y7.jpg"
+   },
+   {
+    "src": "/img/csr/yolanda-8.webp",
+    "w": 800,
+    "h": 600,
+    "file": "gallery/img/ls/y8.jpg"
+   },
+   {
+    "src": "/img/csr/yolanda-9.webp",
+    "w": 800,
+    "h": 600,
+    "file": "gallery/img/ls/y9.jpg"
+   },
+   {
+    "src": "/img/csr/yolanda-10.webp",
+    "w": 800,
+    "h": 600,
+    "file": "gallery/img/ls/y10.jpg"
+   },
+   {
+    "src": "/img/csr/yolanda-11.webp",
+    "w": 800,
+    "h": 600,
+    "file": "gallery/img/ls/y11.jpg"
+   },
+   {
+    "src": "/img/csr/yolanda-12.webp",
+    "w": 800,
+    "h": 600,
+    "file": "gallery/img/ls/y12.jpg"
+   },
+   {
+    "src": "/img/csr/yolanda-13.webp",
+    "w": 800,
+    "h": 600,
+    "file": "gallery/img/ls/y13.jpg"
+   },
+   {
+    "src": "/img/csr/yolanda-14.webp",
+    "w": 800,
+    "h": 600,
+    "file": "gallery/img/ls/y14.jpg"
+   }
+  ],
+  "child-haus": [
+   {
+    "src": "/img/csr/child-haus-1.webp",
+    "w": 800,
+    "h": 600,
+    "file": "gallery/img/ls/c1.jpg"
+   },
+   {
+    "src": "/img/csr/child-haus-2.webp",
+    "w": 800,
+    "h": 600,
+    "file": "gallery/img/ls/c2.jpg"
+   },
+   {
+    "src": "/img/csr/child-haus-3.webp",
+    "w": 800,
+    "h": 600,
+    "file": "gallery/img/ls/c3.jpg"
+   },
+   {
+    "src": "/img/csr/child-haus-4.webp",
+    "w": 800,
+    "h": 600,
+    "file": "gallery/img/ls/c4.jpg"
+   },
+   {
+    "src": "/img/csr/child-haus-5.webp",
+    "w": 800,
+    "h": 600,
+    "file": "gallery/img/ls/c5.jpg"
+   },
+   {
+    "src": "/img/csr/child-haus-6.webp",
+    "w": 800,
+    "h": 600,
+    "file": "gallery/img/ls/c6.jpg"
+   },
+   {
+    "src": "/img/csr/child-haus-7.webp",
+    "w": 800,
+    "h": 600,
+    "file": "gallery/img/ls/c7.jpg"
+   },
+   {
+    "src": "/img/csr/child-haus-8.webp",
+    "w": 800,
+    "h": 600,
+    "file": "gallery/img/ls/c8.jpg"
+   },
+   {
+    "src": "/img/csr/child-haus-9.webp",
+    "w": 800,
+    "h": 600,
+    "file": "gallery/img/ls/c9.jpg"
+   },
+   {
+    "src": "/img/csr/child-haus-10.webp",
+    "w": 800,
+    "h": 600,
+    "file": "gallery/img/ls/c10.jpg"
+   },
+   {
+    "src": "/img/csr/child-haus-11.webp",
+    "w": 800,
+    "h": 600,
+    "file": "gallery/img/ls/c11.jpg"
+   },
+   {
+    "src": "/img/csr/child-haus-12.webp",
+    "w": 800,
+    "h": 600,
+    "file": "gallery/img/ls/c12.jpg"
+   },
+   {
+    "src": "/img/csr/child-haus-13.webp",
+    "w": 800,
+    "h": 600,
+    "file": "gallery/img/ls/c13.jpg"
+   },
+   {
+    "src": "/img/csr/child-haus-14.webp",
+    "w": 800,
+    "h": 600,
+    "file": "gallery/img/ls/c14.jpg"
+   },
+   {
+    "src": "/img/csr/child-haus-15.webp",
+    "w": 800,
+    "h": 600,
+    "file": "gallery/img/ls/c15.jpg"
+   },
+   {
+    "src": "/img/csr/child-haus-16.webp",
+    "w": 800,
+    "h": 600,
+    "file": "gallery/img/ls/c16.jpg"
+   },
+   {
+    "src": "/img/csr/child-haus-17.webp",
+    "w": 800,
+    "h": 600,
+    "file": "gallery/img/ls/c17.jpg"
+   },
+   {
+    "src": "/img/csr/child-haus-18.webp",
+    "w": 800,
+    "h": 600,
+    "file": "gallery/img/ls/c18.jpg"
+   },
+   {
+    "src": "/img/csr/child-haus-19.webp",
+    "w": 800,
+    "h": 600,
+    "file": "gallery/img/ls/c19.jpg"
+   },
+   {
+    "src": "/img/csr/child-haus-20.webp",
+    "w": 800,
+    "h": 600,
+    "file": "gallery/img/ls/c20.jpg"
+   },
+   {
+    "src": "/img/csr/child-haus-21.webp",
+    "w": 800,
+    "h": 600,
+    "file": "gallery/img/ls/c21.jpg"
+   },
+   {
+    "src": "/img/csr/child-haus-22.webp",
+    "w": 800,
+    "h": 600,
+    "file": "gallery/img/ls/c22.jpg"
+   },
+   {
+    "src": "/img/csr/child-haus-23.webp",
+    "w": 800,
+    "h": 600,
+    "file": "gallery/img/ls/c23.jpg"
+   },
+   {
+    "src": "/img/csr/child-haus-24.webp",
+    "w": 800,
+    "h": 600,
+    "file": "gallery/img/ls/c24.jpg"
+   },
+   {
+    "src": "/img/csr/child-haus-25.webp",
+    "w": 800,
+    "h": 600,
+    "file": "gallery/img/ls/c25.jpg"
+   },
+   {
+    "src": "/img/csr/child-haus-26.webp",
+    "w": 800,
+    "h": 600,
+    "file": "gallery/img/ls/c26.jpg"
+   },
+   {
+    "src": "/img/csr/child-haus-27.webp",
+    "w": 800,
+    "h": 600,
+    "file": "gallery/img/ls/c27.jpg"
+   },
+   {
+    "src": "/img/csr/child-haus-28.webp",
+    "w": 800,
+    "h": 600,
+    "file": "gallery/img/ls/c28.jpg"
+   },
+   {
+    "src": "/img/csr/child-haus-29.webp",
+    "w": 800,
+    "h": 600,
+    "file": "gallery/img/ls/c29.jpg"
+   },
+   {
+    "src": "/img/csr/child-haus-30.webp",
+    "w": 800,
+    "h": 600,
+    "file": "gallery/img/ls/c30.jpg"
+   },
+   {
+    "src": "/img/csr/child-haus-31.webp",
+    "w": 800,
+    "h": 600,
+    "file": "gallery/img/ls/c31.jpg"
+   },
+   {
+    "src": "/img/csr/child-haus-32.webp",
+    "w": 800,
+    "h": 600,
+    "file": "gallery/img/ls/c32.jpg"
+   }
+  ]
+ },
+ "other": [
+  {
+   "src": "/img/events/lion-dance-2018.webp",
+   "source": "https://github.com/elim322/victory-website/blob/main/images/events03big.jpg",
+   "author": "Victory Malls",
+   "license": "Victory Malls' own image, from its previous website",
+   "origin": "victory",
+   "mod": "Converted to WebP"
+  },
+  {
+   "src": "/img/leasing/antipolo-lower-ground.webp",
+   "source": "https://github.com/elim322/victory-website/blob/main/images/leasingvps1.jpg",
+   "author": "Victory Malls",
+   "license": "Victory Malls' own image, from its previous website",
+   "origin": "victory",
+   "mod": "Red border cropped off"
+  },
+  {
+   "src": "/img/leasing/pasay-lrt-walkway.webp",
+   "source": "https://github.com/elim322/victory-website/blob/main/images/leasingvpm2.jpg",
+   "author": "Victory Malls",
+   "license": "Victory Malls' own image, from its previous website",
+   "origin": "victory",
+   "mod": "Red border cropped off"
+  },
+  {
+   "src": "/img/logo.webp",
+   "source": "https://github.com/elim322/victory-website/blob/main/images/vlogo.png",
+   "author": "Victory Malls",
+   "license": "Victory Malls' own image, from its previous website",
+   "origin": "victory",
+   "mod": "List of branches under the wordmark cropped off"
+  }
+ ]
+}

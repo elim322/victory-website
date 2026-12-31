@@ -1,0 +1,17 @@
+---
+import images from '../data/images.json';
+const { id, sizes = '100vw', eager = false, class: cls, alt } = Astro.props;
+const i = images.malls[id];
+const url = (w) => `${i.src}-${w}.webp`;
+---
+<img
+  class={cls}
+  src={url(i.widths.find((w) => w >= 1280) ?? i.w)}
+  srcset={i.widths.map((w) => `${url(w)} ${w}w`).join(', ')}
+  sizes={sizes}
+  width={i.w}
+  height={i.h}
+  alt={alt ?? i.alt}
+  loading={eager ? 'eager' : 'lazy'}
+  fetchpriority={eager ? 'high' : undefined}
+/>

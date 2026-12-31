@@ -1,0 +1,6 @@
+---
+// Hours are stated in the page; the script adds whether the mall is open now, Manila time.
+import { hoursText } from '../data/malls.js';
+const { mall } = Astro.props;
+---
+<span class="status" data-open={mall.hours.open} data-close={mall.hours.close}><span class="status-now"></span>{hoursText(mall)}</span>

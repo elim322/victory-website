@@ -1,0 +1,6 @@
+---
+const { rating } = Astro.props;
+---
+<span class="stars" aria-label={`${rating} out of 5 stars`}>
+  {[1, 2, 3, 4, 5].map((n) => <span aria-hidden="true" class:list={[{ on: n <= rating }]}>★</span>)}
+</span>

@@ -1,0 +1,74 @@
+---
+import Base from '../../layouts/Base.astro';
+import Img from '../../components/Img.astro';
+import Status from '../../components/Status.astro';
+import MallPhoto from '../../components/MallPhoto.astro';
+import StoreCard from '../../components/StoreCard.astro';
+import images from '../../data/images.json';
+import { malls, telHref, transportLabels } from '../../data/malls.js';
+import { photoOf } from '../../data/photos.js';
+import { storesIn } from '../../data/directory.js';
+
+export const getStaticPaths = () => malls.map((mall) => ({ params: { id: mall.id }, props: { mall } }));
+const { mall } = Astro.props;
+const stores = storesIn(mall.id);
+const withPhotos = stores.filter((s) => s.place.photo);
+const asCards = withPhotos.length >= 5;
+const featured = asCards ? withPhotos.slice(0, withPhotos.length >= 10 ? 10 : 5) : stores.length <= 24 ? stores : stores.slice(0, 12);
+const [cover, ...gallery] = mall.images;
+const photo = photoOf(mall.id);
+const wide = photo || (cover && images.malls[cover].w >= 1900);
+const bare = !photo && !cover;
+---
+<Base title={`${mall.name}, ${mall.short}`} description={`${mall.name}: ${mall.address}. Hours, stores, parking and directions.`}>
+  <section class:list={['mall-hero', { wide: wide || bare, bare }]}>
+    <MallPhoto mall={mall} eager label={false} sizes={wide ? '100vw' : '(min-width: 860px) 58vw, 100vw'} />
+    <div class="wrap mall-hero-text">
+      <h1>{mall.name}</h1>
+      <p>{mall.region}</p>
+    </div>
+  </section>
+
+  <section class="wrap mall-info">
+    <div class="mall-intro">
+      <p class="lead">{mall.lead}</p>
+      <p>{mall.body}</p>
+      <dl class="facts">{mall.facts.map(([k, v]) => <div><dt>{k}</dt><dd>{v}</dd></div>)}</dl>
+    </div>
+    <dl class="visit">
+      <div><dt>Hours</dt><dd><Status mall={mall} /><span class="sub">Every day. Holiday hours may differ.</span></dd></div>
+      <div><dt>Address</dt><dd>{mall.address}<a class="link" href={mall.maps}>Open in Google Maps</a></dd></div>
+      {(mall.phone || mall.facebook) && (
+        <div><dt>Contact</dt><dd>{mall.phone && <a href={telHref(mall.phone)}>{mall.phone}</a>}{mall.facebook && <a class="link" href={mall.facebook}>Facebook page</a>}</dd></div>
+      )}
+    </dl>
+  </section>
+
+  {gallery.length > 0 && (
+    <div class:list={['wrap', 'gallery', `gallery-${gallery.length}`]}>
+      {gallery.map((id) => <Img id={id} sizes="(min-width: 900px) 50vw, 100vw" />)}
+    </div>
+  )}
+
+  {stores.length > 0 && (
+    <section class="wrap section">
+      <div class="section-head"><h2>Stores</h2>{stores.length > featured.length && <a class="link" href={`/directory/?mall=${mall.id}`}>See all {stores.length}</a>}</div>
+      <ul class={asCards ? 'store-grid' : 'store-list'}>{featured.map((s) => <StoreCard store={s} mall={mall.id} />)}</ul>
+    </section>
+  )}
+
+  <section class="wrap section" id="getting-there">
+    <h2>Getting there</h2>
+    <dl class="routes">
+      {Object.entries(mall.transport).map(([mode, lines]) => (
+        <div><dt>{transportLabels[mode]}</dt>{lines.map((l) => <dd>{l}</dd>)}</div>
+      ))}
+    </dl>
+    {mall.nearby && <p class="nearby">{mall.nearby}</p>}
+  </section>
+
+  <section class="wrap lease-line">
+    <p>Interested in a space at {mall.name}?</p>
+    <a class="btn btn-dark" href="/leasing/">Leasing</a>
+  </section>
+</Base>
