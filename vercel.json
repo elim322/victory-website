@@ -135,6 +135,11 @@
       "statusCode": 301
     },
     {
+      "source": "/victorypark%26shopantipolo\\.html",
+      "destination": "/malls/antipolo/",
+      "statusCode": 301
+    },
+    {
       "source": "/vmpas\\.html",
       "destination": "/malls/pasay/",
       "statusCode": 301
@@ -151,6 +156,11 @@
     },
     {
       "source": "/victorymall&markettanauan\\.html",
+      "destination": "/malls/tanauan/",
+      "statusCode": 301
+    },
+    {
+      "source": "/victorymall%26markettanauan\\.html",
       "destination": "/malls/tanauan/",
       "statusCode": 301
     },

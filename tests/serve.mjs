@@ -9,6 +9,7 @@ const rules = redirects.map((r) => ({ ...r, match: new RegExp(`^${r.source}$`) }
 const types = {
   '.html': 'text/html; charset=utf-8', '.css': 'text/css', '.js': 'text/javascript', '.svg': 'image/svg+xml',
   '.webp': 'image/webp', '.pdf': 'application/pdf', '.woff2': 'font/woff2',
+  '.xml': 'application/xml; charset=utf-8', '.txt': 'text/plain; charset=utf-8',
 };
 
 export const serve = (port = 0) => new Promise((resolve) => {

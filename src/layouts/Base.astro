@@ -6,6 +6,7 @@ import { malls } from '../data/malls.js';
 
 const { title, description } = Astro.props;
 const path = Astro.url.pathname;
+const canonical = new URL(path, 'https://www.victorymalls.com').href;
 const nav = [
   ['/directory/', 'Stores'],
   ['/whats-new/', 'What’s new'],
@@ -22,11 +23,13 @@ const current = (href) => (path.startsWith(href) ? 'page' : undefined);
     <meta name="viewport" content="width=device-width, initial-scale=1" />
     <title>{title ? `${title} | Victory Malls` : 'Victory Malls'}</title>
     <meta name="description" content={description} />
+    <link rel="canonical" href={canonical} />
     <meta name="theme-color" content="#ffffff" />
     <link rel="icon" href="/favicon.svg" type="image/svg+xml" />
     <meta property="og:title" content={title ?? 'Victory Malls'} />
     <meta property="og:description" content={description} />
     <meta property="og:type" content="website" />
+    <meta property="og:url" content={canonical} />
   </head>
   <body>
     <a class="skip" href="#main">Skip to content</a>
